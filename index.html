@@ -1,0 +1,1171 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>لغز حب أحمد وحبيبه ❤️</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:Arial,Tahoma,sans-serif;
+}
+
+body{
+    min-height:100vh;
+    color:#fff;
+    overflow-x:hidden;
+    background:linear-gradient(135deg,#ff9fbd,#ff6fa5,#e73d7d);
+}
+
+/* الخلفية */
+.romantic-bg{
+    position:fixed;
+    inset:0;
+    z-index:0;
+    overflow:hidden;
+    pointer-events:none;
+}
+
+.background-love-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    width:100%;
+    transform:translate(-50%,-50%);
+    text-align:center;
+    font-size:clamp(32px,7vw,85px);
+    font-weight:bold;
+    color:rgba(255,255,255,.18);
+}
+
+.background-love-text span{
+    display:block;
+    font-size:clamp(16px,3vw,32px);
+    margin-top:10px;
+}
+
+.bg-item{
+    position:absolute;
+    animation:floating 6s ease-in-out infinite;
+}
+
+.heart-1{left:5%;top:12%;font-size:48px}
+.heart-2{right:6%;top:18%;font-size:45px;animation-delay:1s}
+.heart-3{left:8%;bottom:12%;font-size:45px;animation-delay:2s}
+.heart-4{right:8%;bottom:10%;font-size:48px;animation-delay:3s}
+.flower-1{left:18%;top:8%;font-size:40px}
+.flower-2{right:18%;top:8%;font-size:40px;animation-delay:2s}
+.flower-3{left:18%;bottom:6%;font-size:40px;animation-delay:3s}
+.flower-4{right:18%;bottom:6%;font-size:40px;animation-delay:4s}
+
+@keyframes floating{
+    0%,100%{transform:translateY(0) rotate(-5deg)}
+    50%{transform:translateY(-18px) rotate(5deg)}
+}
+
+.container{
+    position:relative;
+    z-index:2;
+    width:min(1100px,96%);
+    margin:auto;
+    padding:25px 0 50px;
+    text-align:center;
+}
+
+h1{
+    font-size:clamp(28px,6vw,55px);
+    margin-bottom:12px;
+    text-shadow:0 0 15px #e90058;
+}
+
+.subtitle{
+    font-size:18px;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.room-box,
+.game{
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.45);
+    border-radius:28px;
+    box-shadow:0 12px 40px rgba(120,0,60,.2);
+}
+
+.room-box{
+    padding:20px;
+    margin-bottom:20px;
+}
+
+.room-box h2{
+    margin-bottom:15px;
+}
+
+.room-input{
+    width:min(300px,90%);
+    padding:13px 18px;
+    border:none;
+    border-radius:25px;
+    outline:none;
+    text-align:center;
+    font-size:17px;
+    margin:5px;
+}
+
+.room-button,
+.control{
+    border:none;
+    padding:13px 22px;
+    margin:5px;
+    border-radius:25px;
+    background:linear-gradient(135deg,#ff1768,#ff5b9a);
+    color:#fff;
+    font-size:16px;
+    font-weight:bold;
+    cursor:pointer;
+    box-shadow:0 5px 18px rgba(180,0,70,.3);
+    transition:.2s;
+}
+
+.room-button:hover,
+.control:hover{
+    transform:translateY(-2px);
+}
+
+.room-button:disabled{
+    opacity:.55;
+    cursor:not-allowed;
+}
+
+.room-code{
+    display:none;
+    margin-top:14px;
+    font-size:21px;
+    font-weight:bold;
+}
+
+.status{
+    margin-top:12px;
+    font-size:15px;
+}
+
+.game{
+    padding:20px;
+}
+
+.info{
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:18px;
+}
+
+.info-box{
+    padding:10px 16px;
+    border-radius:22px;
+    background:rgba(255,255,255,.22);
+    border:1px solid rgba(255,255,255,.35);
+}
+
+/* البازل */
+.board{
+    width:min(620px,94vw);
+    aspect-ratio:720 / 1016;
+    margin:auto;
+    display:grid;
+    grid-template-columns:repeat(6,1fr);
+    grid-template-rows:repeat(6,1fr);
+    gap:0;
+    overflow:hidden;
+    border-radius:15px;
+    background:rgba(0,0,0,.15);
+    box-shadow:0 0 30px rgba(255,255,255,.35);
+}
+
+.slot{
+    position:relative;
+    min-width:0;
+    min-height:0;
+    overflow:hidden;
+    background:transparent;
+}
+
+.slot.over{
+    outline:2px solid white;
+    z-index:5;
+}
+
+.piece{
+    width:100%;
+    height:100%;
+    cursor:pointer;
+    user-select:none;
+    -webkit-user-select:none;
+    touch-action:manipulation;
+    background-repeat:no-repeat;
+    background-color:transparent;
+    transition:filter .15s ease,transform .15s ease;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.12);
+}
+
+.piece:hover{
+    filter:brightness(1.08);
+}
+
+.piece.selected{
+    outline:3px solid #fff;
+    outline-offset:-3px;
+    filter:brightness(1.15);
+    z-index:10;
+    position:relative;
+}
+
+.piece.dragging{
+    opacity:.5;
+}
+
+.piece.correct{
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.28);
+}
+
+.controls{
+    margin-top:20px;
+}
+
+/* الفوز */
+.success{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:100;
+    padding:20px;
+    align-items:center;
+    justify-content:center;
+    background:radial-gradient(circle,#ff9bc4,#e93278 60%,#92003b);
+}
+
+.success.show{
+    display:flex;
+}
+
+.love-card{
+    width:min(760px,100%);
+    max-height:92vh;
+    overflow-y:auto;
+    padding:35px 25px;
+    border-radius:32px;
+    background:rgba(255,255,255,.2);
+    backdrop-filter:blur(18px);
+    border:2px solid rgba(255,255,255,.4);
+    box-shadow:0 0 60px rgba(255,20,100,.6);
+}
+
+.love-card h2{
+    font-size:clamp(35px,8vw,70px);
+    margin-bottom:10px;
+}
+
+.love-card h3{
+    font-size:clamp(25px,5vw,43px);
+    margin-bottom:20px;
+    color:#ffe0eb;
+}
+
+.message{
+    font-size:clamp(17px,3vw,25px);
+    line-height:2;
+}
+
+.close-btn{
+    margin-top:25px;
+    border:none;
+    border-radius:25px;
+    padding:13px 28px;
+    background:#fff;
+    color:#b00046;
+    font-size:17px;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* القلوب */
+.heart{
+    position:fixed;
+    bottom:-60px;
+    z-index:200;
+    pointer-events:none;
+    animation:fly linear forwards;
+}
+
+@keyframes fly{
+    from{
+        transform:translateY(0) rotate(0) scale(.6);
+        opacity:1;
+    }
+    to{
+        transform:translateY(-115vh) rotate(360deg) scale(1.5);
+        opacity:0;
+    }
+}
+
+@media(max-width:600px){
+    .container{
+        width:98%;
+        padding-top:15px;
+    }
+
+    .game{
+        padding:12px 4px;
+    }
+
+    .room-box{
+        padding:15px 8px;
+    }
+
+    .board{
+        width:min(96vw,430px);
+        border-radius:10px;
+    }
+
+    .info-box{
+        font-size:13px;
+        padding:8px 10px;
+    }
+
+    .room-button,
+    .control{
+        padding:11px 14px;
+        font-size:14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="romantic-bg">
+    <div class="background-love-text">
+        I LOVE YOU
+        <span>MY EVERYTHING ❤️</span>
+    </div>
+
+    <div class="bg-item heart-1">❤️</div>
+    <div class="bg-item heart-2">💕</div>
+    <div class="bg-item heart-3">💗</div>
+    <div class="bg-item heart-4">💖</div>
+
+    <div class="bg-item flower-1">🌹</div>
+    <div class="bg-item flower-2">🌸</div>
+    <div class="bg-item flower-3">🌹</div>
+    <div class="bg-item flower-4">🌷</div>
+</div>
+
+<div class="container">
+
+    <h1>🧩 لغز حب أحمد وحبيبه ❤️</h1>
+
+    <p class="subtitle">
+        يا حبيبه ❤️ تعالي نجمع الصورة سوا 🥹❤️
+        <br>
+        كل حركة منك أو مني هتظهر عند التاني فورًا ❤️
+    </p>
+
+    <div class="room-box">
+
+        <h2>❤️ غرفة الحب</h2>
+
+        <input
+            id="roomInput"
+            class="room-input"
+            type="text"
+            placeholder="اكتبي كود الغرفة"
+            maxlength="20"
+        >
+
+        <br>
+
+        <button
+            id="createBtn"
+            class="room-button"
+            onclick="createRoom()"
+            disabled
+        >
+            ❤️ جاري الاتصال...
+        </button>
+
+        <button
+            id="joinBtn"
+            class="room-button"
+            onclick="joinRoom()"
+            disabled
+        >
+            💕 دخول الغرفة
+        </button>
+
+        <div id="roomCode" class="room-code"></div>
+
+        <div id="status" class="status">
+            ⏳ جاري الاتصال بـ Firebase...
+        </div>
+
+    </div>
+
+    <div class="game">
+
+        <div class="info">
+            <div class="info-box">
+                القطع الصحيحة:
+                <span id="score">0</span> / 36
+            </div>
+
+            <div class="info-box">
+                📱 اختار قطعة ثم اختار قطعة ثانية للتبديل
+            </div>
+        </div>
+
+        <div id="board" class="board"></div>
+
+        <div class="controls">
+            <button class="control" onclick="resetRoomGame()">
+                🔀 خلط الصورة من جديد
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+<div id="success" class="success">
+
+    <div class="love-card">
+
+        <h2>❤️ I LOVE YOU ❤️</h2>
+        <h3>HABIBA 🥹❤️</h3>
+
+        <div class="message">
+            أنا عايز أقولك إني بحبك وبعشقك والله ❤️
+            <br><br>
+            وإنتي مش بس حبيبتي... إنتي أختي وصحبتي وحياتي كلها ونور عيني وكل حاجة حلوة ليا 🥹❤️
+            <br><br>
+            إنتي عوض ربنا ليا ❤️
+            <br><br>
+            وإنتي هدية ونعمة من ربنا 🥹❤️
+            <br><br>
+            والحاجة اللي بحمد ربنا على وجودها جنبي كل يوم هي إنتي يا حبيبه ❤️
+            <br><br>
+            <strong>بحبك يا أجمل وأحلى حاجة حصلتلي في حياتي ❤️🥹</strong>
+        </div>
+
+        <button class="close-btn" onclick="closeSuccess()">
+            ❤️ بحبك أنا كمان
+        </button>
+
+    </div>
+
+</div>
+
+<script type="module">
+
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+
+import {
+    getAuth,
+    signInAnonymously
+}
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+
+import {
+    getFirestore,
+    doc,
+    setDoc,
+    getDoc,
+    onSnapshot,
+    runTransaction
+}
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+
+
+const firebaseConfig = {
+    apiKey: "AIzaSyCk8uEdbQ-C9CTce_uX8PE5hdzLp38SSbI",
+    authDomain: "ahmed-habiba-puzzle.firebaseapp.com",
+    projectId: "ahmed-habiba-puzzle",
+    storageBucket: "ahmed-habiba-puzzle.firebasestorage.app",
+    messagingSenderId: "605865512523",
+    appId: "1:605865512523:web:584d4b9d37a50f3fadc7ce",
+    measurementId: "G-8X8PDLE8DX"
+};
+
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
+
+let firebaseReady = false;
+let currentRoom = null;
+let unsubscribeRoom = null;
+let selectedPosition = null;
+let draggedPosition = null;
+let successShown = false;
+
+/* معلومات الصورة */
+const imageURL = "puzzle.jpg";
+let puzzleImage = null;
+
+
+/* تحميل الصورة قبل بدء البازل */
+function loadPuzzleImage(){
+
+    return new Promise((resolve,reject)=>{
+
+        const img = new Image();
+
+        img.onload = function(){
+
+            puzzleImage = img;
+
+            console.log(
+                "Puzzle image loaded:",
+                img.naturalWidth,
+                "x",
+                img.naturalHeight
+            );
+
+            resolve(img);
+
+        };
+
+        img.onerror = function(){
+
+            reject(
+                new Error(
+                    "لم يتم العثور على puzzle.jpg"
+                )
+            );
+
+        };
+
+        img.src = imageURL;
+
+    });
+
+}
+
+
+/* Firebase */
+async function startFirebase(){
+
+    try{
+
+        document.getElementById("status").textContent =
+        "⏳ جاري تحميل الصورة والاتصال...";
+
+        await loadPuzzleImage();
+
+        await signInAnonymously(auth);
+
+        firebaseReady = true;
+
+        document.getElementById("status").textContent =
+        "🟢 تم الاتصال وجاهزين للعب سوا ❤️";
+
+        document.getElementById("createBtn").disabled = false;
+        document.getElementById("joinBtn").disabled = false;
+
+        document.getElementById("createBtn").textContent =
+        "❤️ إنشاء غرفة";
+
+    }
+
+    catch(error){
+
+        console.error(error);
+
+        document.getElementById("status").textContent =
+        "❌ خطأ: تأكد إن الصورة اسمها puzzle.jpg";
+
+        alert(
+            "في مشكلة:\n\n" +
+            error.message +
+            "\n\nتأكد إن puzzle.jpg موجودة جنب index.html"
+        );
+
+    }
+
+}
+
+startFirebase();
+
+
+function shuffle(array){
+
+    const arr = [...array];
+
+    for(let i = arr.length - 1; i > 0; i--){
+
+        const j =
+        Math.floor(Math.random() * (i + 1));
+
+        [arr[i],arr[j]] =
+        [arr[j],arr[i]];
+
+    }
+
+    return arr;
+
+}
+
+
+function generateRoomCode(){
+
+    const chars =
+    "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
+
+    let code = "";
+
+    for(let i=0;i<6;i++){
+
+        code += chars[
+            Math.floor(Math.random()*chars.length)
+        ];
+
+    }
+
+    return code;
+
+}
+
+
+/* إنشاء الغرفة */
+window.createRoom = async function(){
+
+    if(!firebaseReady){
+        alert("استنى لحد ما الاتصال يكتمل ❤️");
+        return;
+    }
+
+    try{
+
+        document.getElementById("status").textContent =
+        "⏳ جاري إنشاء الغرفة...";
+
+        const code = generateRoomCode();
+
+        const roomRef = doc(db,"rooms",code);
+
+        let board =
+        shuffle(
+            Array.from(
+                {length:36},
+                (_,i)=>i
+            )
+        );
+
+        while(board.every((piece,index)=>piece===index)){
+            board = shuffle(Array.from({length:36},(_,i)=>i));
+        }
+
+        await setDoc(roomRef,{
+            board:board,
+            finished:false,
+            createdAt:Date.now()
+        });
+
+        await joinRoomByCode(code);
+
+    }
+
+    catch(error){
+
+        console.error(error);
+
+        alert(
+            "خطأ أثناء إنشاء الغرفة:\n" +
+            error.message
+        );
+
+    }
+
+};
+
+
+/* دخول الغرفة */
+window.joinRoom = async function(){
+
+    const code =
+    document.getElementById("roomInput")
+    .value
+    .trim()
+    .toUpperCase();
+
+    if(!code){
+        alert("اكتب كود الغرفة ❤️");
+        return;
+    }
+
+    await joinRoomByCode(code);
+
+};
+
+
+async function joinRoomByCode(code){
+
+    try{
+
+        const roomRef = doc(db,"rooms",code);
+
+        const snap = await getDoc(roomRef);
+
+        if(!snap.exists()){
+            alert("الغرفة غير موجودة ❌");
+            return;
+        }
+
+        currentRoom = code;
+
+        document.getElementById("roomInput").value = code;
+
+        const roomCode =
+        document.getElementById("roomCode");
+
+        roomCode.style.display = "block";
+
+        roomCode.textContent =
+        "❤️ كود الغرفة: " + code;
+
+        document.getElementById("status").textContent =
+        "🟢 متصل بالغرفة — العبوا سوا ❤️";
+
+        if(unsubscribeRoom){
+            unsubscribeRoom();
+        }
+
+        unsubscribeRoom =
+        onSnapshot(roomRef,(snapshot)=>{
+
+            if(!snapshot.exists()) return;
+
+            const data = snapshot.data();
+
+            selectedPosition = null;
+
+            renderBoard(data.board);
+
+            if(data.finished){
+                showSuccess();
+            }else{
+                successShown = false;
+            }
+
+        });
+
+    }
+
+    catch(error){
+
+        console.error(error);
+
+        alert(
+            "خطأ أثناء دخول الغرفة:\n" +
+            error.message
+        );
+
+    }
+
+}
+
+
+/* رسم البازل */
+function renderBoard(board){
+
+    const boardElement =
+    document.getElementById("board");
+
+    boardElement.innerHTML = "";
+
+    for(let position=0;position<36;position++){
+
+        const slot =
+        document.createElement("div");
+
+        slot.className = "slot";
+
+        slot.dataset.position = position;
+
+        slot.addEventListener("dragover",(e)=>{
+            e.preventDefault();
+            slot.classList.add("over");
+        });
+
+        slot.addEventListener("dragleave",()=>{
+            slot.classList.remove("over");
+        });
+
+        slot.addEventListener("drop",(e)=>{
+
+            e.preventDefault();
+
+            slot.classList.remove("over");
+
+            if(
+                draggedPosition !== null &&
+                draggedPosition !== position
+            ){
+                movePiece(
+                    draggedPosition,
+                    position
+                );
+            }
+
+        });
+
+        const pieceId = board[position];
+
+        const piece =
+        createPiece(
+            pieceId,
+            position
+        );
+
+        if(pieceId === position){
+            piece.classList.add("correct");
+        }
+
+        slot.appendChild(piece);
+
+        boardElement.appendChild(slot);
+
+    }
+
+    updateScore(board);
+
+}
+
+
+/* إنشاء القطعة */
+function createPiece(pieceId,position){
+
+    const element =
+    document.createElement("div");
+
+    element.className = "piece";
+
+    const row = Math.floor(pieceId / 6);
+    const col = pieceId % 6;
+
+    /*
+    الطريقة الجديدة:
+    حجم الصورة = 6 مرات حجم القطعة
+    والمكان محسوب بالبكسل بالنسبة للقطعة
+    */
+
+    element.style.backgroundImage =
+    `url("${imageURL}")`;
+
+    element.style.backgroundSize =
+    "600% 600%";
+
+    element.style.backgroundPosition =
+    `${(col / 5) * 100}% ${(row / 5) * 100}%`;
+
+
+    /* اختيار القطع - للموبايل */
+
+    element.addEventListener("click",async()=>{
+
+        if(!currentRoom){
+            alert("ادخل غرفة الأول ❤️");
+            return;
+        }
+
+        if(selectedPosition === null){
+
+            selectedPosition = position;
+
+            document
+            .querySelectorAll(".piece")
+            .forEach(p=>{
+                p.classList.remove("selected");
+            });
+
+            element.classList.add("selected");
+
+            return;
+
+        }
+
+        if(selectedPosition === position){
+
+            selectedPosition = null;
+
+            element.classList.remove("selected");
+
+            return;
+
+        }
+
+        const from = selectedPosition;
+        const to = position;
+
+        selectedPosition = null;
+
+        document
+        .querySelectorAll(".piece")
+        .forEach(p=>{
+            p.classList.remove("selected");
+        });
+
+        await movePiece(from,to);
+
+    });
+
+
+    /* السحب - للكمبيوتر */
+
+    element.draggable = true;
+
+    element.addEventListener("dragstart",()=>{
+
+        draggedPosition = position;
+
+        element.classList.add("dragging");
+
+    });
+
+    element.addEventListener("dragend",()=>{
+
+        element.classList.remove("dragging");
+
+        draggedPosition = null;
+
+        document
+        .querySelectorAll(".slot")
+        .forEach(slot=>{
+            slot.classList.remove("over");
+        });
+
+    });
+
+    return element;
+
+}
+
+
+/* تبديل القطع */
+async function movePiece(from,to){
+
+    if(!currentRoom || from===to) return;
+
+    const roomRef =
+    doc(db,"rooms",currentRoom);
+
+    try{
+
+        await runTransaction(
+            db,
+            async(transaction)=>{
+
+                const snapshot =
+                await transaction.get(roomRef);
+
+                if(!snapshot.exists()){
+                    throw new Error("الغرفة غير موجودة");
+                }
+
+                const data =
+                snapshot.data();
+
+                const board =
+                [...data.board];
+
+                [board[from],board[to]] =
+                [board[to],board[from]];
+
+                const finished =
+                board.every(
+                    (piece,index)=>piece===index
+                );
+
+                transaction.update(roomRef,{
+                    board:board,
+                    finished:finished
+                });
+
+            }
+        );
+
+    }
+
+    catch(error){
+
+        console.error(error);
+
+        alert("حصل خطأ أثناء تحريك القطعة ❌");
+
+    }
+
+}
+
+
+/* السكور */
+function updateScore(board){
+
+    let score = 0;
+
+    board.forEach((piece,index)=>{
+
+        if(piece===index){
+            score++;
+        }
+
+    });
+
+    document.getElementById("score").textContent =
+    score;
+
+}
+
+
+/* إعادة الخلط */
+window.resetRoomGame = async function(){
+
+    if(!currentRoom){
+        alert("ادخل غرفة الأول ❤️");
+        return;
+    }
+
+    try{
+
+        let board =
+        shuffle(
+            Array.from(
+                {length:36},
+                (_,i)=>i
+            )
+        );
+
+        while(board.every((p,i)=>p===i)){
+            board =
+            shuffle(
+                Array.from({length:36},(_,i)=>i)
+            );
+        }
+
+        const roomRef =
+        doc(db,"rooms",currentRoom);
+
+        await runTransaction(
+            db,
+            async(transaction)=>{
+
+                const snapshot =
+                await transaction.get(roomRef);
+
+                if(!snapshot.exists()){
+                    throw new Error("الغرفة غير موجودة");
+                }
+
+                transaction.update(roomRef,{
+                    board:board,
+                    finished:false
+                });
+
+            }
+        );
+
+        successShown = false;
+
+        document
+        .getElementById("success")
+        .classList.remove("show");
+
+    }
+
+    catch(error){
+
+        console.error(error);
+
+        alert("حصل خطأ أثناء الخلط ❌");
+
+    }
+
+};
+
+
+/* الفوز */
+function showSuccess(){
+
+    if(successShown) return;
+
+    successShown = true;
+
+    document
+    .getElementById("success")
+    .classList.add("show");
+
+    createHearts();
+
+}
+
+
+window.closeSuccess = function(){
+
+    document
+    .getElementById("success")
+    .classList.remove("show");
+
+};
+
+
+/* القلوب */
+function createHearts(){
+
+    const hearts =
+    ["❤️","💖","💕","💗","💘","💓"];
+
+    for(let i=0;i<30;i++){
+
+        setTimeout(()=>{
+
+            const heart =
+            document.createElement("div");
+
+            heart.className = "heart";
+
+            heart.textContent =
+            hearts[
+                Math.floor(
+                    Math.random()*hearts.length
+                )
+            ];
+
+            heart.style.left =
+            Math.random()*100 + "vw";
+
+            heart.style.fontSize =
+            (20+Math.random()*40) + "px";
+
+            heart.style.animationDuration =
+            (4+Math.random()*3) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(()=>{
+                heart.remove();
+            },7500);
+
+        },i*100);
+
+    }
+
+}
+
+</script>
+
+</body>
+</html>
