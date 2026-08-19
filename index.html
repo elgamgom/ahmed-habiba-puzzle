@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,11 +7,6 @@
 <title>لغز حب أحمد وحبيبه ❤️</title>
 
 <style>
-
-/* =====================================================
-   RESET
-===================================================== */
-
 *{
     box-sizing:border-box;
     margin:0;
@@ -20,35 +14,16 @@
     font-family:Arial,Tahoma,sans-serif;
 }
 
-
-/* =====================================================
-   BODY
-===================================================== */
-
 body{
     min-height:100vh;
     color:#fff;
     overflow-x:hidden;
-
     background:
-        radial-gradient(
-            circle at top,
-            #ffc1d8 0%,
-            transparent 35%
-        ),
-        linear-gradient(
-            135deg,
-            #ff9fbd,
-            #ff6fa5,
-            #d91f68
-        );
+        radial-gradient(circle at top,#ffc1d8 0%,transparent 35%),
+        linear-gradient(135deg,#ff9fbd,#ff6fa5,#d91f68);
 }
 
-
-/* =====================================================
-   BACKGROUND
-===================================================== */
-
+/* الخلفية */
 .romantic-bg{
     position:fixed;
     inset:0;
@@ -64,12 +39,9 @@ body{
     width:100%;
     transform:translate(-50%,-50%);
     text-align:center;
-
     font-size:clamp(35px,8vw,90px);
     font-weight:900;
-
     color:rgba(255,255,255,.14);
-    letter-spacing:2px;
 }
 
 .background-love-text span{
@@ -83,99 +55,38 @@ body{
     animation:floating 6s ease-in-out infinite;
 }
 
-.heart-1{
-    left:5%;
-    top:12%;
-    font-size:48px;
-}
-
-.heart-2{
-    right:6%;
-    top:18%;
-    font-size:45px;
-    animation-delay:1s;
-}
-
-.heart-3{
-    left:8%;
-    bottom:12%;
-    font-size:45px;
-    animation-delay:2s;
-}
-
-.heart-4{
-    right:8%;
-    bottom:10%;
-    font-size:48px;
-    animation-delay:3s;
-}
-
-.flower-1{
-    left:18%;
-    top:8%;
-    font-size:40px;
-}
-
-.flower-2{
-    right:18%;
-    top:8%;
-    font-size:40px;
-    animation-delay:2s;
-}
-
-.flower-3{
-    left:18%;
-    bottom:6%;
-    font-size:40px;
-    animation-delay:3s;
-}
-
-.flower-4{
-    right:18%;
-    bottom:6%;
-    font-size:40px;
-    animation-delay:4s;
-}
+.heart-1{left:5%;top:12%;font-size:48px}
+.heart-2{right:6%;top:18%;font-size:45px;animation-delay:1s}
+.heart-3{left:8%;bottom:12%;font-size:45px;animation-delay:2s}
+.heart-4{right:8%;bottom:10%;font-size:48px;animation-delay:3s}
+.flower-1{left:18%;top:8%;font-size:40px}
+.flower-2{right:18%;top:8%;font-size:40px;animation-delay:2s}
+.flower-3{left:18%;bottom:6%;font-size:40px;animation-delay:3s}
+.flower-4{right:18%;bottom:6%;font-size:40px;animation-delay:4s}
 
 @keyframes floating{
-
     0%,100%{
-        transform:
-            translateY(0)
-            rotate(-5deg);
+        transform:translateY(0) rotate(-5deg);
     }
 
     50%{
-        transform:
-            translateY(-18px)
-            rotate(5deg);
+        transform:translateY(-18px) rotate(5deg);
     }
 }
-
-
-/* =====================================================
-   CONTAINER
-===================================================== */
 
 .container{
     position:relative;
     z-index:2;
-
     width:min(1100px,96%);
     margin:auto;
-
     padding:25px 0 50px;
-
     text-align:center;
 }
 
 h1{
     font-size:clamp(28px,6vw,55px);
-
     margin-bottom:12px;
-
-    text-shadow:
-        0 0 15px #e90058;
+    text-shadow:0 0 15px #e90058;
 }
 
 .subtitle{
@@ -184,109 +95,35 @@ h1{
     margin-bottom:20px;
 }
 
-
-/* =====================================================
-   GLASS
-===================================================== */
-
 .room-box,
-.game{
-
-    background:
-        rgba(255,255,255,.18);
-
-    backdrop-filter:
-        blur(15px);
-
-    -webkit-backdrop-filter:
-        blur(15px);
-
-    border:
-        1px solid
-        rgba(255,255,255,.45);
-
+.game,
+.image-box{
+    background:rgba(255,255,255,.18);
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.45);
     border-radius:28px;
-
-    box-shadow:
-        0 12px 40px
-        rgba(120,0,60,.2);
+    box-shadow:0 12px 40px rgba(120,0,60,.2);
 }
 
-
-/* =====================================================
-   IMAGE BOX
-===================================================== */
-
 .image-box{
-
-    margin:
-        0 auto 20px;
-
-    padding:18px;
-
     max-width:650px;
-
-    border-radius:22px;
-
-    background:
-        rgba(255,255,255,.12);
-
-    border:
-        1px solid
-        rgba(255,255,255,.3);
+    margin:0 auto 20px;
+    padding:18px;
 }
 
 .image-box h3{
     margin-bottom:10px;
 }
 
-.image-help{
-
-    font-size:14px;
-
-    line-height:1.9;
-
-    opacity:.95;
-
-    margin-bottom:12px;
-}
-
-.image-name{
-
-    display:inline-block;
-
-    padding:6px 12px;
-
-    border-radius:15px;
-
-    background:
-        rgba(255,255,255,.18);
-
-    font-weight:bold;
-}
-
 .image-status{
-
-    margin-top:12px;
-
-    font-size:14px;
-
-    line-height:1.8;
-
-    min-height:25px;
-
-    word-break:break-word;
+    margin-top:10px;
+    min-height:24px;
+    line-height:1.7;
 }
-
-
-/* =====================================================
-   ROOM
-===================================================== */
 
 .room-box{
-
     padding:20px;
-
     margin-bottom:20px;
 }
 
@@ -295,56 +132,28 @@ h1{
 }
 
 .room-input{
-
     width:min(300px,90%);
-
-    padding:
-        13px 18px;
-
+    padding:13px 18px;
     border:none;
-
     border-radius:25px;
-
     outline:none;
-
     text-align:center;
-
     font-size:17px;
-
     margin:5px;
 }
 
 .room-button,
 .control{
-
     border:none;
-
-    padding:
-        13px 22px;
-
+    padding:13px 22px;
     margin:5px;
-
     border-radius:25px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #ff1768,
-            #ff5b9a
-        );
-
+    background:linear-gradient(135deg,#ff1768,#ff5b9a);
     color:#fff;
-
     font-size:16px;
-
     font-weight:bold;
-
     cursor:pointer;
-
-    box-shadow:
-        0 5px 18px
-        rgba(180,0,70,.3);
-
+    box-shadow:0 5px 18px rgba(180,0,70,.3);
     transition:.2s;
 }
 
@@ -357,182 +166,104 @@ h1{
 .control:disabled{
     opacity:.5;
     cursor:not-allowed;
-    transform:none;
 }
 
 .room-code{
-
     display:none;
-
     margin-top:15px;
-
     font-size:22px;
-
     font-weight:bold;
-
     padding:10px;
-
     border-radius:20px;
-
-    background:
-        rgba(255,255,255,.15);
+    background:rgba(255,255,255,.15);
 }
 
 .status{
-
     margin-top:12px;
-
     font-size:15px;
-
     line-height:1.9;
 }
-
-
-/* =====================================================
-   GAME
-===================================================== */
 
 .game{
     padding:20px;
 }
 
 .info{
-
     display:flex;
-
     justify-content:center;
-
     flex-wrap:wrap;
-
     gap:10px;
-
     margin-bottom:18px;
 }
 
 .info-box{
-
-    padding:
-        10px 16px;
-
+    padding:10px 16px;
     border-radius:22px;
-
-    background:
-        rgba(255,255,255,.22);
-
-    border:
-        1px solid
-        rgba(255,255,255,.35);
+    background:rgba(255,255,255,.22);
+    border:1px solid rgba(255,255,255,.35);
 }
 
-
-/* =====================================================
-   BOARD
-===================================================== */
-
+/* البازل */
 .board{
-
     width:min(650px,94vw);
-
-    aspect-ratio:1 / 1;
-
+    aspect-ratio:1/1;
     margin:auto;
 
     display:grid;
+    grid-template-columns:repeat(6,1fr);
+    grid-template-rows:repeat(6,1fr);
 
-    grid-template-columns:
-        repeat(6,1fr);
-
-    grid-template-rows:
-        repeat(6,1fr);
-
-    gap:2px;
+    gap:1px;
+    padding:1px;
 
     overflow:hidden;
-
-    padding:2px;
-
     border-radius:16px;
 
-    background:
-        rgba(255,255,255,.22);
+    background:rgba(255,255,255,.3);
 
     box-shadow:
-        0 0 30px
-        rgba(255,255,255,.4),
-
-        0 15px 45px
-        rgba(100,0,50,.35);
+        0 0 30px rgba(255,255,255,.4),
+        0 15px 45px rgba(100,0,50,.35);
 }
 
 .slot{
-
     position:relative;
-
+    overflow:hidden;
     min-width:0;
     min-height:0;
-
-    overflow:hidden;
-
-    background:
-        rgba(0,0,0,.12);
-
-    border-radius:2px;
+    background:rgba(0,0,0,.12);
 }
 
 .slot.over{
-
-    outline:
-        3px solid white;
-
+    outline:3px solid white;
     outline-offset:-3px;
-
-    z-index:20;
 }
 
-
-/*
-   القطعة نفسها تغطي 6 × 6
-   من حجم الـslot
-*/
-
 .piece{
-
-    position:absolute;
-
-    width:600%;
-    height:600%;
-
-    max-width:none;
-    max-height:none;
+    width:100%;
+    height:100%;
 
     background-repeat:no-repeat;
+    background-size:600% 600%;
 
     cursor:pointer;
-
     user-select:none;
     -webkit-user-select:none;
-
     touch-action:manipulation;
 
-    transition:
-        filter .15s ease,
-        opacity .15s ease;
+    transition:filter .15s ease,transform .15s ease;
 }
 
 .piece:hover{
-    filter:brightness(1.08);
+    filter:brightness(1.1);
 }
 
 .piece.selected{
-
-    outline:
-        3px solid #fff;
-
+    outline:3px solid white;
     outline-offset:-3px;
-
-    filter:brightness(1.2);
-
-    z-index:50;
+    filter:brightness(1.25);
+    position:relative;
+    z-index:10;
 }
 
 .piece.dragging{
@@ -540,44 +271,23 @@ h1{
 }
 
 .piece.correct{
-
-    box-shadow:
-        inset
-        0 0 0 1px
-        rgba(255,255,255,.35);
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.45);
 }
 
 .controls{
     margin-top:20px;
 }
 
-
-/* =====================================================
-   SUCCESS
-===================================================== */
-
+/* الفوز */
 .success{
-
     display:none;
-
     position:fixed;
-
     inset:0;
-
     z-index:100;
-
     padding:20px;
-
     align-items:center;
     justify-content:center;
-
-    background:
-        radial-gradient(
-            circle,
-            #ffb5d1,
-            #e93278 55%,
-            #92003b
-        );
+    background:radial-gradient(circle,#ffb5d1,#e93278 55%,#92003b);
 }
 
 .success.show{
@@ -585,132 +295,67 @@ h1{
 }
 
 .love-card{
-
     width:min(760px,100%);
-
     max-height:92vh;
-
     overflow-y:auto;
-
-    padding:
-        35px 25px;
-
+    padding:35px 25px;
     border-radius:32px;
-
-    background:
-        rgba(255,255,255,.2);
-
-    backdrop-filter:
-        blur(18px);
-
-    -webkit-backdrop-filter:
-        blur(18px);
-
-    border:
-        2px solid
-        rgba(255,255,255,.4);
-
-    box-shadow:
-        0 0 60px
-        rgba(255,20,100,.6);
-
+    background:rgba(255,255,255,.2);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
+    border:2px solid rgba(255,255,255,.4);
+    box-shadow:0 0 60px rgba(255,20,100,.6);
     text-align:center;
 }
 
 .love-card h2{
-
-    font-size:
-        clamp(35px,8vw,70px);
-
+    font-size:clamp(35px,8vw,70px);
     margin-bottom:10px;
 }
 
 .love-card h3{
-
-    font-size:
-        clamp(25px,5vw,43px);
-
+    font-size:clamp(25px,5vw,43px);
     margin-bottom:20px;
-
     color:#ffe0eb;
 }
 
 .message{
-
-    font-size:
-        clamp(17px,3vw,25px);
-
+    font-size:clamp(17px,3vw,25px);
     line-height:2;
 }
 
 .close-btn{
-
     margin-top:25px;
-
     border:none;
-
     border-radius:25px;
-
-    padding:
-        13px 28px;
-
+    padding:13px 28px;
     background:#fff;
-
     color:#b00046;
-
     font-size:17px;
-
     font-weight:bold;
-
     cursor:pointer;
 }
 
-
-/* =====================================================
-   FLOATING HEARTS
-===================================================== */
-
+/* القلوب */
 .heart{
-
     position:fixed;
-
     bottom:-60px;
-
     z-index:200;
-
     pointer-events:none;
-
-    animation:
-        fly linear forwards;
+    animation:fly linear forwards;
 }
 
 @keyframes fly{
-
     from{
-
-        transform:
-            translateY(0)
-            rotate(0)
-            scale(.6);
-
+        transform:translateY(0) rotate(0) scale(.6);
         opacity:1;
     }
 
     to{
-
-        transform:
-            translateY(-115vh)
-            rotate(360deg)
-            scale(1.5);
-
+        transform:translateY(-115vh) rotate(360deg) scale(1.5);
         opacity:0;
     }
 }
-
-
-/* =====================================================
-   MOBILE
-===================================================== */
 
 @media(max-width:600px){
 
@@ -729,7 +374,6 @@ h1{
 
     .board{
         width:min(96vw,430px);
-        border-radius:10px;
     }
 
     .info-box{
@@ -746,30 +390,17 @@ h1{
     .subtitle{
         font-size:15px;
     }
-
 }
-
 </style>
 </head>
 
-
 <body>
-
-
-<!-- =====================================================
-     BACKGROUND
-===================================================== -->
 
 <div class="romantic-bg">
 
     <div class="background-love-text">
-
         I LOVE YOU
-
-        <span>
-            AHMED ❤️ HABIBA
-        </span>
-
+        <span>AHMED ❤️ HABIBA</span>
     </div>
 
     <div class="bg-item heart-1">❤️</div>
@@ -784,81 +415,34 @@ h1{
 
 </div>
 
-
-<!-- =====================================================
-     MAIN
-===================================================== -->
-
 <div class="container">
 
-    <h1>
-        🧩 لغز حب أحمد وحبيبه ❤️
-    </h1>
+    <h1>🧩 لغز حب أحمد وحبيبه ❤️</h1>
 
     <p class="subtitle">
-
         يا حبيبه ❤️ تعالي نجمع الصورة سوا 🥹❤️
-
         <br>
-
         كل حركة منك أو مني هتظهر عند التاني فورًا ❤️
-
     </p>
-
-
-    <!-- =================================================
-         IMAGE
-    ================================================= -->
 
     <div class="image-box">
 
-        <h3>
-            🖼️ صورة البازل
-        </h3>
+        <h3>🖼️ صورة البازل</h3>
 
-        <div class="image-help">
-
-            اسم الصورة المطلوب بالضبط:
-
-            <br>
-
-            <span class="image-name">
-                puzzle.jpg.jpeg
-            </span>
-
-            <br>
-
-            لازم تكون الصورة في نفس مكان
-            <strong>index.html</strong>.
-
-            <br>
-
-            <strong>
-                ❤️ الصورة لا تحتاج Firebase Storage
-            </strong>
-
+        <div>
+            اسم الصورة:
+            <strong>puzzle.jpg.jpeg</strong>
         </div>
 
-        <div
-            id="imageStatus"
-            class="image-status">
-
-            ⏳ جاري فحص الصورة...
-
+        <div id="imageStatus" class="image-status">
+            ⏳ جاري تحميل الصورة...
         </div>
 
     </div>
 
-
-    <!-- =================================================
-         ROOM
-    ================================================= -->
-
     <div class="room-box">
 
-        <h2>
-            ❤️ غرفة الحب
-        </h2>
+        <h2>❤️ غرفة الحب</h2>
 
         <input
             id="roomInput"
@@ -871,108 +455,56 @@ h1{
 
         <br>
 
-        <button
-            id="createBtn"
-            class="room-button"
-            disabled>
-
-            ⏳ جاري الاتصال...
-
+        <button id="createBtn" class="room-button" disabled>
+            ⏳ جاري التجهيز...
         </button>
 
-        <button
-            id="joinBtn"
-            class="room-button"
-            disabled>
-
+        <button id="joinBtn" class="room-button" disabled>
             💕 دخول الغرفة
-
         </button>
 
-        <div
-            id="roomCode"
-            class="room-code">
-        </div>
+        <div id="roomCode" class="room-code"></div>
 
-        <div
-            id="status"
-            class="status">
-
+        <div id="status" class="status">
             ⏳ جاري تجهيز الموقع...
-
         </div>
 
     </div>
-
-
-    <!-- =================================================
-         GAME
-    ================================================= -->
 
     <div class="game">
 
         <div class="info">
 
             <div class="info-box">
-
                 القطع الصحيحة:
-
-                <span id="score">
-                    0
-                </span>
-
-                / 36
-
+                <span id="score">0</span> / 36
             </div>
 
             <div class="info-box">
-
                 📱 اختار قطعة ثم اختار قطعة ثانية للتبديل
-
             </div>
 
         </div>
 
-        <div
-            id="board"
-            class="board">
-        </div>
+        <div id="board" class="board"></div>
 
         <div class="controls">
-
-            <button
-                id="resetBtn"
-                class="control"
-                disabled>
-
+            <button id="resetBtn" class="control" disabled>
                 🔀 خلط الصورة من جديد
-
             </button>
-
         </div>
 
     </div>
 
 </div>
 
-
-<!-- =====================================================
-     SUCCESS
-===================================================== -->
-
-<div
-    id="success"
-    class="success">
+<div id="success" class="success">
 
     <div class="love-card">
 
-        <h2>
-            ❤️ I LOVE YOU ❤️
-        </h2>
+        <h2>❤️ I LOVE YOU ❤️</h2>
 
-        <h3>
-            HABIBA 🥹❤️
-        </h3>
+        <h3>HABIBA 🥹❤️</h3>
 
         <div class="message">
 
@@ -980,9 +512,7 @@ h1{
 
             <br><br>
 
-            وإنتي مش بس حبيبتي...
-            إنتي أختي وصحبتي وحياتي كلها
-            ونور عيني وكل حاجة حلوة ليا 🥹❤️
+            وإنتي مش بس حبيبتي... إنتي أختي وصحبتي وحياتي كلها ونور عيني وكل حاجة حلوة ليا 🥹❤️
 
             <br><br>
 
@@ -994,52 +524,34 @@ h1{
 
             <br><br>
 
-            والحاجة اللي بحمد ربنا على وجودها جنبي
-            كل يوم هي إنتي يا حبيبه ❤️
+            والحاجة اللي بحمد ربنا على وجودها جنبي كل يوم هي إنتي يا حبيبه ❤️
 
             <br><br>
 
             <strong>
-
-                بحبك يا أجمل وأحلى حاجة حصلتلي
-                في حياتي ❤️🥹
-
+                بحبك يا أجمل وأحلى حاجة حصلتلي في حياتي ❤️🥹
             </strong>
 
         </div>
 
-        <button
-            id="closeSuccess"
-            class="close-btn">
-
+        <button id="closeSuccess" class="close-btn">
             ❤️ بحبك أنا كمان
-
         </button>
 
     </div>
 
 </div>
 
-
 <script type="module">
 
-
-/* =====================================================
-   FIREBASE IMPORTS
-===================================================== */
-
-import {
-    initializeApp
-}
-from
-"https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
+import { initializeApp }
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
 
 import {
     getAuth,
     signInAnonymously
 }
-from
-"https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
 
 import {
     getFirestore,
@@ -1049,1158 +561,490 @@ import {
     onSnapshot,
     runTransaction
 }
-from
-"https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
+from "https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
 
-
-/* =====================================================
-   FIREBASE CONFIG
-===================================================== */
 
 const firebaseConfig = {
-
-    apiKey:
-    "AIzaSyCk8uEdbQ-C9CTce_uX8PE5hdzLp38SSbI",
-
-    authDomain:
-    "ahmed-habiba-puzzle.firebaseapp.com",
-
-    projectId:
-    "ahmed-habiba-puzzle",
-
-    storageBucket:
-    "ahmed-habiba-puzzle.firebasestorage.app",
-
-    messagingSenderId:
-    "605865512523",
-
-    appId:
-    "1:605865512523:web:584d4b9d37a50f3fadc7ce",
-
-    measurementId:
-    "G-8X8PDLE8DX"
+    apiKey: "AIzaSyCk8uEdbQ-C9CTce_uX8PE5hdzLp38SSbI",
+    authDomain: "ahmed-habiba-puzzle.firebaseapp.com",
+    projectId: "ahmed-habiba-puzzle",
+    storageBucket: "ahmed-habiba-puzzle.firebasestorage.app",
+    messagingSenderId: "605865512523",
+    appId: "1:605865512523:web:584d4b9d37a50f3fadc7ce"
 };
 
 
-/* =====================================================
-   FIREBASE INIT
-===================================================== */
-
-const app =
-initializeApp(firebaseConfig);
-
-const auth =
-getAuth(app);
-
-const db =
-getFirestore(app);
+const app = initializeApp(firebaseConfig);
+const auth = getAuth(app);
+const db = getFirestore(app);
 
 
-/* =====================================================
-   SETTINGS
-===================================================== */
-
-/*
-   مهم:
-   الصورة لازم تكون بجانب index.html
-*/
-
-const IMAGE_FILE_NAME =
-"puzzle.jpg.jpeg";
-
-const TOTAL_PIECES =
-36;
-
-const GRID_SIZE =
-6;
+/* الإعدادات */
+const IMAGE_FILE_NAME = "puzzle.jpg.jpeg";
+const GRID_SIZE = 6;
+const TOTAL_PIECES = GRID_SIZE * GRID_SIZE;
 
 
-/* =====================================================
-   STATE
-===================================================== */
-
-let firebaseReady =
-false;
-
-let currentRoom =
-null;
-
-let unsubscribeRoom =
-null;
-
-let selectedPosition =
-null;
-
-let draggedPosition =
-null;
-
-let successShown =
-false;
-
-let imageReady =
-false;
-
-let imageURL =
-null;
+/* الحالة */
+let firebaseReady = false;
+let imageReady = false;
+let imageURL = "";
+let currentRoom = null;
+let unsubscribeRoom = null;
+let selectedPosition = null;
+let draggedPosition = null;
+let successShown = false;
 
 
-/* =====================================================
-   ELEMENTS
-===================================================== */
-
-const imageStatus =
-document.getElementById(
-    "imageStatus"
-);
-
-const statusElement =
-document.getElementById(
-    "status"
-);
-
-const createButton =
-document.getElementById(
-    "createBtn"
-);
-
-const joinButton =
-document.getElementById(
-    "joinBtn"
-);
-
-const resetButton =
-document.getElementById(
-    "resetBtn"
-);
-
-const roomInput =
-document.getElementById(
-    "roomInput"
-);
-
-const roomCodeElement =
-document.getElementById(
-    "roomCode"
-);
-
-const boardElement =
-document.getElementById(
-    "board"
-);
-
-const scoreElement =
-document.getElementById(
-    "score"
-);
-
-const successElement =
-document.getElementById(
-    "success"
-);
+/* العناصر */
+const imageStatus = document.getElementById("imageStatus");
+const statusElement = document.getElementById("status");
+const createButton = document.getElementById("createBtn");
+const joinButton = document.getElementById("joinBtn");
+const resetButton = document.getElementById("resetBtn");
+const roomInput = document.getElementById("roomInput");
+const roomCodeElement = document.getElementById("roomCode");
+const boardElement = document.getElementById("board");
+const scoreElement = document.getElementById("score");
+const successElement = document.getElementById("success");
 
 
-/* =====================================================
-   STATUS
-===================================================== */
+function updateButtons(){
 
-function setStatus(message){
+    createButton.disabled = !(firebaseReady && imageReady);
+    joinButton.disabled = !firebaseReady;
+    resetButton.disabled = !currentRoom;
 
-    statusElement.innerHTML =
-        message;
-
+    if(firebaseReady && imageReady){
+        createButton.textContent = "❤️ إنشاء غرفة";
+    }else{
+        createButton.textContent = "⏳ جاري التجهيز...";
+    }
 }
 
 
-/* =====================================================
-   LOAD IMAGE
-===================================================== */
-
+/* تحميل الصورة */
 function loadPuzzleImage(){
 
-    return new Promise(
-        (resolve,reject)=>{
+    return new Promise((resolve,reject)=>{
 
-            const image =
-                new Image();
+        const image = new Image();
 
-            /*
-               إنشاء رابط صحيح للصورة
-               بناءً على مكان index.html
-            */
+        imageURL = new URL(
+            IMAGE_FILE_NAME,
+            window.location.href
+        ).href;
 
-            imageURL =
-                new URL(
-                    IMAGE_FILE_NAME,
-                    window.location.href
-                ).href;
+        image.onload = ()=>{
 
+            imageReady = true;
 
-            image.onload =
-            function(){
+            imageStatus.innerHTML =
+                "🟢 الصورة اشتغلت بنجاح ❤️<br>" +
+                "📐 المقاس: " +
+                image.naturalWidth +
+                " × " +
+                image.naturalHeight;
 
-                imageReady =
-                    true;
+            resolve();
+        };
 
+        image.onerror = ()=>{
 
-                /*
-                   نخلي البورد بنفس
-                   نسبة أبعاد الصورة
-                */
+            imageReady = false;
 
-                boardElement.style.aspectRatio =
-                    `${image.naturalWidth}/${image.naturalHeight}`;
+            imageStatus.innerHTML =
+                "❌ لم يتم العثور على الصورة: <strong>" +
+                IMAGE_FILE_NAME +
+                "</strong>";
 
+            reject(
+                new Error("لم يتم العثور على " + IMAGE_FILE_NAME)
+            );
+        };
 
-                imageStatus.innerHTML =
-                `
-                    🟢 الصورة اشتغلت بنجاح ❤️
-
-                    <br><br>
-
-                    📄 الملف:
-
-                    <strong>
-                        ${IMAGE_FILE_NAME}
-                    </strong>
-
-                    <br>
-
-                    📐 المقاس:
-
-                    <strong>
-                        ${image.naturalWidth}
-                        ×
-                        ${image.naturalHeight}
-                    </strong>
-                `;
-
-
-                resolve(image);
-
-            };
-
-
-            image.onerror =
-            function(){
-
-                imageReady =
-                    false;
-
-
-                imageStatus.innerHTML =
-                `
-                    ❌ الصورة لم يتم تحميلها.
-
-                    <br><br>
-
-                    الموقع يبحث عن:
-
-                    <br>
-
-                    <strong>
-                        ${IMAGE_FILE_NAME}
-                    </strong>
-
-                    <br><br>
-
-                    📍 الرابط الذي حاول الموقع فتحه:
-
-                    <br>
-
-                    <small
-                        style="
-                            display:block;
-                            margin-top:8px;
-                            word-break:break-all;
-                            opacity:.85;
-                        "
-                    >
-                        ${imageURL}
-                    </small>
-
-                    <br>
-
-                    تأكد أن الصورة موجودة بجانب
-                    <strong>index.html</strong>.
-                `;
-
-
-                reject(
-                    new Error(
-                        "IMAGE_NOT_FOUND: " +
-                        imageURL
-                    )
-                );
-
-            };
-
-
-            /*
-               بدون cache حتى نضمن
-               أن المتصفح يجرب الصورة
-               الجديدة
-            */
-
-            image.src =
-                imageURL +
-                (
-                    imageURL.includes("?")
-                    ? "&"
-                    : "?"
-                ) +
-                "v=" +
-                Date.now();
-
-        }
-    );
-
+        image.src = imageURL;
+    });
 }
 
 
-/* =====================================================
-   SHUFFLE
-===================================================== */
+/* الاتصال */
+async function connectFirebase(){
 
+    try{
+
+        statusElement.innerHTML =
+            "⏳ جاري الاتصال بـ Firebase...";
+
+        await signInAnonymously(auth);
+
+        firebaseReady = true;
+
+        statusElement.innerHTML =
+            "🟢 تم الاتصال وجاهزين للعب سوا ❤️";
+
+    }catch(error){
+
+        firebaseReady = false;
+
+        console.error(error);
+
+        statusElement.innerHTML =
+            "❌ فشل الاتصال بـ Firebase:<br>" +
+            error.message;
+
+    }finally{
+
+        updateButtons();
+
+    }
+}
+
+
+/* الخلط */
 function shuffle(array){
 
-    const result =
-        [...array];
+    const result = [...array];
 
-
-    for(
-        let i =
-        result.length - 1;
-
-        i > 0;
-
-        i--
-    ){
+    for(let i = result.length - 1; i > 0; i--){
 
         const j =
-            Math.floor(
-                Math.random() *
-                (i + 1)
-            );
+            Math.floor(Math.random() * (i + 1));
 
-
-        [
-            result[i],
-            result[j]
-        ] =
-        [
-            result[j],
-            result[i]
-        ];
+        [result[i],result[j]] =
+            [result[j],result[i]];
 
     }
 
-
     return result;
-
 }
 
-
-/* =====================================================
-   CREATE SHUFFLED BOARD
-===================================================== */
 
 function createShuffledBoard(){
 
     let board;
 
-
     do{
 
-        board =
-            shuffle(
-                Array.from(
-                    {
-                        length:
-                            TOTAL_PIECES
-                    },
-                    (_,index)=>
-                        index
-                )
-            );
+        board = shuffle(
+            Array.from(
+                {length:TOTAL_PIECES},
+                (_,i)=>i
+            )
+        );
 
-    }
-    while(
-        board.every(
-            (piece,index)=>
-                piece === index
-        )
+    }while(
+        board.every((piece,index)=>piece === index)
     );
 
-
     return board;
-
 }
 
 
-/* =====================================================
-   ROOM CODE
-===================================================== */
-
+/* كود الغرفة */
 function generateRoomCode(){
 
-    const characters =
+    const chars =
         "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
 
+    let code = "";
 
-    let code =
-        "";
+    for(let i = 0; i < 6; i++){
 
-
-    for(
-        let i = 0;
-
-        i < 6;
-
-        i++
-    ){
-
-        code +=
-            characters[
-                Math.floor(
-                    Math.random() *
-                    characters.length
-                )
-            ];
+        code += chars[
+            Math.floor(Math.random() * chars.length)
+        ];
 
     }
-
 
     return code;
-
 }
 
 
-/* =====================================================
-   UPDATE BUTTONS
-===================================================== */
-
-function updateButtons(){
-
-    const canCreate =
-        firebaseReady &&
-        imageReady;
-
-
-    createButton.disabled =
-        !canCreate;
-
-
-    joinButton.disabled =
-        !firebaseReady;
-
-
-    resetButton.disabled =
-        !currentRoom;
-
-
-    if(canCreate){
-
-        createButton.textContent =
-            "❤️ إنشاء غرفة";
-
-    }
-    else{
-
-        createButton.textContent =
-            "⏳ تجهيز...";
-
-    }
-
-}
-
-
-/* =====================================================
-   FIREBASE CONNECTION
-===================================================== */
-
-async function connectFirebase(){
-
-    try{
-
-        setStatus(
-            "⏳ جاري الاتصال بـ Firebase..."
-        );
-
-
-        await signInAnonymously(
-            auth
-        );
-
-
-        firebaseReady =
-            true;
-
-
-        setStatus(
-            `
-            🟢 تم الاتصال بـ Firebase ❤️
-
-            <br>
-
-            جاهز لإنشاء أو دخول غرفة.
-            `
-        );
-
-
-        updateButtons();
-
-    }
-
-    catch(error){
-
-        firebaseReady =
-            false;
-
-
-        console.error(
-            "Firebase connection error:",
-            error
-        );
-
-
-        let message =
-            error.message ||
-            "";
-
-
-        if(
-            message.includes(
-                "auth/operation-not-allowed"
-            )
-        ){
-
-            message =
-            `
-                Anonymous Authentication
-                غير مفعّل.
-
-                <br><br>
-
-                افتح Firebase:
-
-                <br>
-
-                Authentication
-                →
-                Sign-in method
-                →
-                Anonymous
-                →
-                Enable
-            `;
-
-        }
-        else if(
-            message.includes("network") ||
-            message.includes("offline")
-        ){
-
-            message =
-            `
-                الإنترنت أو اتصال Firebase
-                غير متاح.
-
-                <br><br>
-
-                تأكد أنك فاتح الموقع من:
-
-                <br>
-
-                <strong>
-                    https://
-                </strong>
-
-                وليس:
-
-                <br>
-
-                <strong>
-                    file://
-                </strong>
-            `;
-
-        }
-
-
-        setStatus(
-            `
-            ❌ لم يتم الاتصال بـ Firebase
-
-            <br><br>
-
-            ${message}
-            `
-        );
-
-
-        console.error(
-            error
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   CREATE ROOM
-===================================================== */
-
+/* إنشاء غرفة */
 async function createRoom(){
 
-    if(!firebaseReady){
+    if(!firebaseReady || !imageReady){
 
-        alert(
-            "Firebase غير متصل ❤️"
-        );
-
+        alert("الموقع لسه بيجهز ❤️");
         return;
 
     }
-
-
-    if(!imageReady){
-
-        alert(
-            "الصورة puzzle.jpg.jpeg غير موجودة ❤️"
-        );
-
-        return;
-
-    }
-
-
-    createButton.disabled =
-        true;
-
 
     try{
 
-        setStatus(
-            "⏳ جاري إنشاء غرفة الحب..."
-        );
+        createButton.disabled = true;
 
+        statusElement.innerHTML =
+            "⏳ جاري إنشاء الغرفة...";
 
-        let code =
-            generateRoomCode();
+        let code;
+        let roomRef;
+        let exists = true;
 
+        while(exists){
 
-        let roomRef =
-            doc(
+            code = generateRoomCode();
+
+            roomRef = doc(
                 db,
                 "rooms",
                 code
             );
 
+            const oldRoom =
+                await getDoc(roomRef);
 
-        let existing =
-            await getDoc(
-                roomRef
-            );
-
-
-        while(
-            existing.exists()
-        ){
-
-            code =
-                generateRoomCode();
-
-
-            roomRef =
-                doc(
-                    db,
-                    "rooms",
-                    code
-                );
-
-
-            existing =
-                await getDoc(
-                    roomRef
-                );
+            exists = oldRoom.exists();
 
         }
-
 
         const board =
             createShuffledBoard();
 
+        await setDoc(roomRef,{
+            board:board,
+            finished:false,
+            createdAt:Date.now()
+        });
 
-        await setDoc(
-            roomRef,
-            {
+        await openRoom(code);
 
-                board:
-                    board,
+    }catch(error){
 
-                finished:
-                    false,
-
-                createdAt:
-                    Date.now()
-
-            }
-        );
-
-
-        setStatus(
-            `
-                🟢 تم إنشاء الغرفة ❤️
-
-                <br>
-
-                ابعت الكود لحبيبه:
-
-                <br><br>
-
-                <strong
-                    style="
-                        font-size:28px;
-                        letter-spacing:4px;
-                    "
-                >
-                    ${code}
-                </strong>
-            `
-        );
-
-
-        await openRoom(
-            code
-        );
-
-    }
-
-    catch(error){
-
-        console.error(
-            "Create room error:",
-            error
-        );
-
+        console.error(error);
 
         alert(
             "خطأ أثناء إنشاء الغرفة:\n\n" +
-            (error.message || error)
+            error.message
         );
 
+        statusElement.innerHTML =
+            "❌ لم يتم إنشاء الغرفة:<br>" +
+            error.message;
 
-        setStatus(
-            `
-                ❌ لم يتم إنشاء الغرفة
-
-                <br>
-
-                ${error.message || error}
-            `
-        );
-
-    }
-
-    finally{
+    }finally{
 
         updateButtons();
 
     }
-
 }
 
 
-/* =====================================================
-   JOIN ROOM
-===================================================== */
-
+/* دخول غرفة */
 async function joinRoom(){
 
     const code =
-        roomInput
-        .value
+        roomInput.value
         .trim()
         .toUpperCase();
 
-
     if(!code){
 
-        alert(
-            "اكتب كود الغرفة ❤️"
-        );
-
+        alert("اكتب كود الغرفة ❤️");
         return;
 
     }
-
 
     if(code.length !== 6){
 
-        alert(
-            "كود الغرفة لازم يكون 6 أحرف ❤️"
-        );
-
+        alert("كود الغرفة لازم يكون 6 أحرف ❤️");
         return;
 
     }
-
 
     if(!firebaseReady){
 
-        alert(
-            "Firebase غير متصل ❤️"
-        );
-
+        alert("Firebase غير متصل ❌");
         return;
 
     }
 
-
-    await openRoom(
-        code
-    );
-
+    await openRoom(code);
 }
 
 
-/* =====================================================
-   OPEN ROOM
-===================================================== */
-
+/* فتح الغرفة */
 async function openRoom(code){
 
     try{
 
-        setStatus(
-            "⏳ جاري فتح الغرفة..."
-        );
-
+        statusElement.innerHTML =
+            "⏳ جاري فتح الغرفة...";
 
         const roomRef =
-            doc(
-                db,
-                "rooms",
-                code
-            );
-
+            doc(db,"rooms",code);
 
         const snapshot =
-            await getDoc(
-                roomRef
-            );
-
+            await getDoc(roomRef);
 
         if(!snapshot.exists()){
 
-            alert(
-                "الغرفة غير موجودة ❌"
-            );
+            alert("الغرفة غير موجودة ❌");
 
-
-            setStatus(
-                "❌ الغرفة غير موجودة."
-            );
-
+            statusElement.innerHTML =
+                "❌ الغرفة غير موجودة.";
 
             return;
 
         }
 
-
-        const data =
-            snapshot.data();
-
+        const data = snapshot.data();
 
         if(
-            !Array.isArray(
-                data.board
-            )
-            ||
-            data.board.length !==
-                TOTAL_PIECES
+            !Array.isArray(data.board) ||
+            data.board.length !== TOTAL_PIECES
         ){
 
             throw new Error(
-                "بيانات البازل داخل الغرفة غير صحيحة."
+                "بيانات البازل غير صحيحة."
             );
 
         }
 
+        currentRoom = code;
 
-        currentRoom =
-            code;
+        roomInput.value = code;
 
-
-        roomInput.value =
-            code;
-
-
-        roomCodeElement.style.display =
-            "block";
-
+        roomCodeElement.style.display = "block";
 
         roomCodeElement.textContent =
-            "❤️ كود الغرفة: " +
-            code;
+            "❤️ كود الغرفة: " + code;
 
+        selectedPosition = null;
 
-        selectedPosition =
-            null;
+        renderBoard(data.board);
 
-
-        renderBoard(
-            data.board
-        );
-
-
-        setStatus(
-            `
-                🟢 متصل بالغرفة ❤️
-
-                <br>
-
-                أي حركة منك أو من حبيبه
-                هتظهر عند الطرف الثاني فورًا.
-            `
-        );
-
+        statusElement.innerHTML =
+            "🟢 متصل بالغرفة ❤️<br>" +
+            "ابعت الكود لحبيبه وخليكم تجمعوا الصورة سوا 🥹❤️";
 
         if(unsubscribeRoom){
-
             unsubscribeRoom();
-
         }
 
+        unsubscribeRoom = onSnapshot(
 
-        unsubscribeRoom =
-            onSnapshot(
+            roomRef,
 
-                roomRef,
+            roomSnapshot=>{
 
-                roomSnapshot=>{
+                if(!roomSnapshot.exists()){
+                    return;
+                }
 
-                    if(
-                        !roomSnapshot.exists()
-                    ){
+                const room =
+                    roomSnapshot.data();
 
-                        setStatus(
-                            "❌ الغرفة اتقفلت."
-                        );
+                if(
+                    !Array.isArray(room.board) ||
+                    room.board.length !== TOTAL_PIECES
+                ){
+                    return;
+                }
 
-                        return;
+                selectedPosition = null;
 
-                    }
+                renderBoard(room.board);
 
+                if(room.finished === true){
 
-                    const room =
-                        roomSnapshot.data();
+                    showSuccess();
 
+                }else{
 
-                    if(
-                        !Array.isArray(
-                            room.board
-                        )
-                        ||
-                        room.board.length !==
-                            TOTAL_PIECES
-                    ){
-
-                        return;
-
-                    }
-
-
-                    selectedPosition =
-                        null;
-
-
-                    renderBoard(
-                        room.board
-                    );
-
-
-                    if(
-                        room.finished === true
-                    ){
-
-                        showSuccess();
-
-                    }
-                    else{
-
-                        successShown =
-                            false;
-
-
-                        successElement
-                        .classList
-                        .remove(
-                            "show"
-                        );
-
-                    }
-
-                },
-
-                error=>{
-
-                    console.error(
-                        "Realtime error:",
-                        error
-                    );
-
-
-                    setStatus(
-                        `
-                            ❌ انقطع الاتصال بالغرفة.
-
-                            <br>
-
-                            ${error.message}
-                        `
-                    );
+                    successShown = false;
 
                 }
-            );
 
+            },
+
+            error=>{
+
+                console.error(
+                    "Firestore realtime error:",
+                    error
+                );
+
+                statusElement.innerHTML =
+                    "❌ مشكلة في الاتصال بالغرفة:<br>" +
+                    error.message;
+
+            }
+
+        );
 
         updateButtons();
 
-    }
+    }catch(error){
 
-    catch(error){
-
-        console.error(
-            "Open room error:",
-            error
-        );
-
+        console.error(error);
 
         alert(
-            "خطأ أثناء دخول الغرفة:\n\n" +
-            (error.message || error)
+            "خطأ أثناء فتح الغرفة:\n\n" +
+            error.message
         );
 
-
-        setStatus(
-            `
-                ❌ تعذر فتح الغرفة
-
-                <br>
-
-                ${error.message || error}
-            `
-        );
+        statusElement.innerHTML =
+            "❌ خطأ أثناء فتح الغرفة:<br>" +
+            error.message;
 
     }
-
 }
 
 
-/* =====================================================
-   RENDER BOARD
-===================================================== */
-
+/* رسم البازل */
 function renderBoard(board){
 
-    boardElement.innerHTML =
-        "";
-
+    boardElement.innerHTML = "";
 
     for(
         let position = 0;
-
         position < TOTAL_PIECES;
-
         position++
     ){
 
         const slot =
-            document.createElement(
-                "div"
-            );
+            document.createElement("div");
 
+        slot.className = "slot";
 
-        slot.className =
-            "slot";
+        slot.addEventListener("dragover",e=>{
 
+            e.preventDefault();
 
-        slot.dataset.position =
-            position;
+            slot.classList.add("over");
 
+        });
 
-        /*
-           DRAG OVER
-        */
+        slot.addEventListener("dragleave",()=>{
 
-        slot.addEventListener(
-            "dragover",
-            event=>{
+            slot.classList.remove("over");
 
-                event.preventDefault();
+        });
 
-                slot.classList.add(
-                    "over"
+        slot.addEventListener("drop",async e=>{
+
+            e.preventDefault();
+
+            slot.classList.remove("over");
+
+            if(
+                draggedPosition !== null &&
+                draggedPosition !== position
+            ){
+
+                await movePiece(
+                    draggedPosition,
+                    position
                 );
 
             }
-        );
 
-
-        /*
-           DRAG LEAVE
-        */
-
-        slot.addEventListener(
-            "dragleave",
-            ()=>{
-
-                slot.classList.remove(
-                    "over"
-                );
-
-            }
-        );
-
-
-        /*
-           DROP
-        */
-
-        slot.addEventListener(
-            "drop",
-            async event=>{
-
-                event.preventDefault();
-
-
-                slot.classList.remove(
-                    "over"
-                );
-
-
-                if(
-                    draggedPosition !== null
-                    &&
-                    draggedPosition !== position
-                ){
-
-                    await movePiece(
-                        draggedPosition,
-                        position
-                    );
-
-                }
-
-            }
-        );
-
+        });
 
         const pieceId =
             board[position];
-
 
         const piece =
             createPiece(
@@ -2208,3343 +1052,196 @@ function renderBoard(board){
                 position
             );
 
+        if(pieceId === position){
 
-        if(
-            pieceId === position
-        ){
-
-            piece.classList.add(
-                "correct"
-            );
+            piece.classList.add("correct");
 
         }
 
+        slot.appendChild(piece);
 
-        slot.appendChild(
-            piece
-        );
-
-
-        boardElement.appendChild(
-            slot
-        );
+        boardElement.appendChild(slot);
 
     }
 
-
-    updateScore(
-        board
-    );
-
+    updateScore(board);
 }
 
 
-/* =====================================================
-   CREATE PIECE
-===================================================== */
-
-function createPiece(
-    pieceId,
-    position
-){
+/* إنشاء قطعة */
+function createPiece(pieceId,position){
 
     const piece =
-        document.createElement(
-            "div"
-        );
+        document.createElement("div");
 
-
-    piece.className =
-        "piece";
-
-
-    /*
-       تحديد مكان القطعة
-       داخل الصورة الأصلية
-    */
+    piece.className = "piece";
 
     const row =
-        Math.floor(
-            pieceId /
-            GRID_SIZE
-        );
+        Math.floor(pieceId / GRID_SIZE);
 
-
-    const column =
-        pieceId %
-        GRID_SIZE;
-
-
-    piece.style.width =
-        "600%";
-
-
-    piece.style.height =
-        "600%";
-
-
-    piece.style.left =
-        (-column * 100) +
-        "%";
-
-
-    piece.style.top =
-        (-row * 100) +
-        "%";
-
-
-    /*
-       الصورة الحقيقية
-    */
+    const col =
+        pieceId % GRID_SIZE;
 
     piece.style.backgroundImage =
         `url("${imageURL}")`;
 
-
     piece.style.backgroundSize =
-        "600% 600%";
+        `${GRID_SIZE * 100}% ${GRID_SIZE * 100}%`;
 
+    const x =
+        (col / (GRID_SIZE - 1)) * 100;
+
+    const y =
+        (row / (GRID_SIZE - 1)) * 100;
 
     piece.style.backgroundPosition =
-        `${column * 20}% ${row * 20}%`;
+        `${x}% ${y}%`;
 
 
-    piece.style.backgroundRepeat =
-        "no-repeat";
+    /* للموبايل */
+    piece.addEventListener("click",async()=>{
 
+        if(!currentRoom){
 
-    /*
-       CLICK
-    */
+            alert("ادخل غرفة الأول ❤️");
+            return;
 
-    piece.addEventListener(
-        "click",
-        async()=>{
+        }
 
-            if(!currentRoom){
+        if(selectedPosition === null){
 
-                alert(
-                    "ادخل غرفة الأول ❤️"
-                );
-
-                return;
-
-            }
-
-
-            if(
-                selectedPosition ===
-                null
-            ){
-
-                selectedPosition =
-                    position;
-
-
-                clearSelection();
-
-
-                piece.classList.add(
-                    "selected"
-                );
-
-
-                return;
-
-            }
-
-
-            if(
-                selectedPosition ===
-                position
-            ){
-
-                selectedPosition =
-                    null;
-
-
-                clearSelection();
-
-
-                return;
-
-            }
-
-
-            const from =
-                selectedPosition;
-
-
-            const to =
-                position;
-
-
-            selectedPosition =
-                null;
-
+            selectedPosition = position;
 
             clearSelection();
 
-
-            await movePiece(
-                from,
-                to
-            );
-
-        }
-    );
-
-
-    /*
-       DRAG
-    */
-
-    piece.draggable =
-        true;
-
-
-    piece.addEventListener(
-        "dragstart",
-        ()=>{
-            
-            draggedPosition =
-                position;
-
-
-            piece.classList.add(
-                "dragging"
-            );
-
-        }
-    );
-
-
-    piece.addEventListener(
-        "dragend",
-        ()=>{
-
-            piece.classList.remove(
-                "dragging"
-            );
-
-
-            draggedPosition =
-                null;
-
-
-            document
-            .querySelectorAll(
-                ".slot"
-            )
-            .forEach(
-                slot=>{
-                    slot.classList.remove(
-                        "over"
-                    );
-                }
-            );
-
-        }
-    );
-
-
-    return piece;
-
-}
-
-
-/* =====================================================
-   CLEAR SELECTION
-===================================================== */
-
-function clearSelection(){
-
-    document
-    .querySelectorAll(
-        ".piece"
-    )
-    .forEach(
-        piece=>{
-            piece.classList.remove(
-                "selected"
-            );
-        }
-    );
-
-}
-
-
-/* =====================================================
-   MOVE PIECE
-===================================================== */
-
-async function movePiece(
-    from,
-    to
-){
-
-    if(
-        !currentRoom
-        ||
-        from === to
-    ){
-
-        return;
-
-    }
-
-
-    const roomRef =
-        doc(
-            db,
-            "rooms",
-            currentRoom
-        );
-
-
-    try{
-
-        await runTransaction(
-            db,
-            async transaction=>{
-
-                const snapshot =
-                    await transaction.get(
-                        roomRef
-                    );
-
-
-                if(
-                    !snapshot.exists()
-                ){
-
-                    throw new Error(
-                        "الغرفة غير موجودة."
-                    );
-
-                }
-
-
-                const data =
-                    snapshot.data();
-
-
-                const board =
-                    Array.isArray(
-                        data.board
-                    )
-                    ?
-                    [...data.board]
-                    :
-                    [];
-
-
-                if(
-                    board.length !==
-                    TOTAL_PIECES
-                ){
-
-                    throw new Error(
-                        "بيانات البازل غير صحيحة."
-                    );
-
-                }
-
-
-                /*
-                   تبديل القطعتين
-                */
-
-                [
-                    board[from],
-                    board[to]
-                ] =
-                [
-                    board[to],
-                    board[from]
-                ];
-
-
-                /*
-                   فحص الفوز
-                */
-
-                const finished =
-                    board.every(
-                        (piece,index)=>
-                            piece === index
-                    );
-
-
-                transaction.update(
-                    roomRef,
-                    {
-
-                        board:
-                            board,
-
-                        finished:
-                            finished
-
-                    }
-                );
-
-            }
-        );
-
-    }
-
-    catch(error){
-
-        console.error(
-            "Move error:",
-            error
-        );
-
-
-        alert(
-            "حصل خطأ أثناء تحريك القطعة:\n\n" +
-            error.message
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   SCORE
-===================================================== */
-
-function updateScore(board){
-
-    let score =
-        0;
-
-
-    board.forEach(
-        (piece,index)=>{
-
-            if(
-                piece === index
-            ){
-
-                score++;
-
-            }
-
-        }
-    );
-
-
-    scoreElement.textContent =
-        score;
-
-}
-
-
-/* =====================================================
-   RESET GAME
-===================================================== */
-
-async function resetRoomGame(){
-
-    if(!currentRoom){
-
-        alert(
-            "ادخل غرفة الأول ❤️"
-        );
-
-        return;
-
-    }
-
-
-    try{
-
-        const newBoard =
-            createShuffledBoard();
-
-
-        const roomRef =
-            doc(
-                db,
-                "rooms",
-                currentRoom
-            );
-
-
-        await runTransaction(
-            db,
-            async transaction=>{
-
-                const snapshot =
-                    await transaction.get(
-                        roomRef
-                    );
-
-
-                if(
-                    !snapshot.exists()
-                ){
-
-                    throw new Error(
-                        "الغرفة غير موجودة."
-                    );
-
-                }
-
-
-                transaction.update(
-                    roomRef,
-                    {
-
-                        board:
-                            newBoard,
-
-                        finished:
-                            false
-
-                    }
-                );
-
-            }
-        );
-
-
-        successShown =
-            false;
-
-
-        successElement
-        .classList
-        .remove(
-            "show"
-        );
-
-    }
-
-    catch(error){
-
-        console.error(
-            "Reset error:",
-            error
-        );
-
-
-        alert(
-            "حصل خطأ أثناء الخلط:\n\n" +
-            error.message
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   SUCCESS
-===================================================== */
-
-function showSuccess(){
-
-    if(successShown)
-        return;
-
-
-    successShown =
-        true;
-
-
-    successElement
-    .classList
-    .add(
-        "show"
-    );
-
-
-    createHearts();
-
-}
-
-
-/* =====================================================
-   CLOSE SUCCESS
-===================================================== */
-
-function closeSuccess(){
-
-    successElement
-    .classList
-    .remove(
-        "show"
-    );
-
-}
-
-
-/* =====================================================
-   HEARTS
-===================================================== */
-
-function createHearts(){
-
-    const hearts = [
-        "❤️",
-        "💖",
-        "💕",
-        "💗",
-        "💘",
-        "💓"
-    ];
-
-
-    for(
-        let i = 0;
-
-        i < 30;
-
-        i++
-    ){
-
-        setTimeout(
-            ()=>{
-
-                const heart =
-                    document.createElement(
-                        "div"
-                    );
-
-
-                heart.className =
-                    "heart";
-
-
-                heart.textContent =
-                    hearts[
-                        Math.floor(
-                            Math.random() *
-                            hearts.length
-                        )
-                    ];
-
-
-                heart.style.left =
-                    Math.random() *
-                    100 +
-                    "vw";
-
-
-                heart.style.fontSize =
-                    (
-                        20 +
-                        Math.random() *
-                        40
-                    ) +
-                    "px";
-
-
-                heart.style.animationDuration =
-                    (
-                        4 +
-                        Math.random() *
-                        3
-                    ) +
-                    "s";
-
-
-                document.body.appendChild(
-                    heart
-                );
-
-
-                setTimeout(
-                    ()=>{
-                        heart.remove();
-                    },
-                    7500
-                );
-
-            },
-            i * 100
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   BUTTON EVENTS
-===================================================== */
-
-createButton.addEventListener(
-    "click",
-    createRoom
-);
-
-
-joinButton.addEventListener(
-    "click",
-    joinRoom
-);
-
-
-resetButton.addEventListener(
-    "click",
-    resetRoomGame
-);
-
-
-document
-.getElementById(
-    "closeSuccess"
-)
-.addEventListener(
-    "click",
-    closeSuccess
-);
-
-
-/* =====================================================
-   ENTER KEY
-===================================================== */
-
-roomInput.addEventListener(
-    "keydown",
-    event=>{
-
-        if(
-            event.key ===
-            "Enter"
-        ){
-
-            joinRoom();
-
-        }
-
-    }
-);
-
-
-/* =====================================================
-   START
-===================================================== */
-
-async function start(){
-
-    /*
-       تحميل الصورة أولًا
-    */
-
-    try{
-
-        await loadPuzzleImage();
-
-    }
-<!DOCTYPE html>
-<html lang="ar" dir="rtl">
-
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-<title>لغز حب أحمد وحبيبه ❤️</title>
-
-<style>
-
-/* =====================================================
-   RESET
-===================================================== */
-
-*{
-    box-sizing:border-box;
-    margin:0;
-    padding:0;
-    font-family:Arial,Tahoma,sans-serif;
-}
-
-
-/* =====================================================
-   BODY
-===================================================== */
-
-body{
-    min-height:100vh;
-    color:#fff;
-    overflow-x:hidden;
-
-    background:
-        radial-gradient(
-            circle at top,
-            #ffc1d8 0%,
-            transparent 35%
-        ),
-        linear-gradient(
-            135deg,
-            #ff9fbd,
-            #ff6fa5,
-            #d91f68
-        );
-}
-
-
-/* =====================================================
-   BACKGROUND
-===================================================== */
-
-.romantic-bg{
-    position:fixed;
-    inset:0;
-    z-index:0;
-    overflow:hidden;
-    pointer-events:none;
-}
-
-.background-love-text{
-    position:absolute;
-    top:50%;
-    left:50%;
-    width:100%;
-    transform:translate(-50%,-50%);
-    text-align:center;
-
-    font-size:clamp(35px,8vw,90px);
-    font-weight:900;
-
-    color:rgba(255,255,255,.14);
-    letter-spacing:2px;
-}
-
-.background-love-text span{
-    display:block;
-    margin-top:10px;
-    font-size:clamp(16px,3vw,30px);
-}
-
-.bg-item{
-    position:absolute;
-    animation:floating 6s ease-in-out infinite;
-}
-
-.heart-1{
-    left:5%;
-    top:12%;
-    font-size:48px;
-}
-
-.heart-2{
-    right:6%;
-    top:18%;
-    font-size:45px;
-    animation-delay:1s;
-}
-
-.heart-3{
-    left:8%;
-    bottom:12%;
-    font-size:45px;
-    animation-delay:2s;
-}
-
-.heart-4{
-    right:8%;
-    bottom:10%;
-    font-size:48px;
-    animation-delay:3s;
-}
-
-.flower-1{
-    left:18%;
-    top:8%;
-    font-size:40px;
-}
-
-.flower-2{
-    right:18%;
-    top:8%;
-    font-size:40px;
-    animation-delay:2s;
-}
-
-.flower-3{
-    left:18%;
-    bottom:6%;
-    font-size:40px;
-    animation-delay:3s;
-}
-
-.flower-4{
-    right:18%;
-    bottom:6%;
-    font-size:40px;
-    animation-delay:4s;
-}
-
-@keyframes floating{
-
-    0%,100%{
-        transform:
-            translateY(0)
-            rotate(-5deg);
-    }
-
-    50%{
-        transform:
-            translateY(-18px)
-            rotate(5deg);
-    }
-}
-
-
-/* =====================================================
-   CONTAINER
-===================================================== */
-
-.container{
-    position:relative;
-    z-index:2;
-
-    width:min(1100px,96%);
-    margin:auto;
-
-    padding:25px 0 50px;
-
-    text-align:center;
-}
-
-h1{
-    font-size:clamp(28px,6vw,55px);
-
-    margin-bottom:12px;
-
-    text-shadow:
-        0 0 15px #e90058;
-}
-
-.subtitle{
-    font-size:18px;
-    line-height:1.8;
-    margin-bottom:20px;
-}
-
-
-/* =====================================================
-   GLASS
-===================================================== */
-
-.room-box,
-.game{
-
-    background:
-        rgba(255,255,255,.18);
-
-    backdrop-filter:
-        blur(15px);
-
-    -webkit-backdrop-filter:
-        blur(15px);
-
-    border:
-        1px solid
-        rgba(255,255,255,.45);
-
-    border-radius:28px;
-
-    box-shadow:
-        0 12px 40px
-        rgba(120,0,60,.2);
-}
-
-
-/* =====================================================
-   IMAGE BOX
-===================================================== */
-
-.image-box{
-
-    margin:
-        0 auto 20px;
-
-    padding:18px;
-
-    max-width:650px;
-
-    border-radius:22px;
-
-    background:
-        rgba(255,255,255,.12);
-
-    border:
-        1px solid
-        rgba(255,255,255,.3);
-}
-
-.image-box h3{
-    margin-bottom:10px;
-}
-
-.image-help{
-
-    font-size:14px;
-
-    line-height:1.9;
-
-    opacity:.95;
-
-    margin-bottom:12px;
-}
-
-.image-name{
-
-    display:inline-block;
-
-    padding:6px 12px;
-
-    border-radius:15px;
-
-    background:
-        rgba(255,255,255,.18);
-
-    font-weight:bold;
-}
-
-.image-status{
-
-    margin-top:12px;
-
-    font-size:14px;
-
-    line-height:1.8;
-
-    min-height:25px;
-
-    word-break:break-word;
-}
-
-
-/* =====================================================
-   ROOM
-===================================================== */
-
-.room-box{
-
-    padding:20px;
-
-    margin-bottom:20px;
-}
-
-.room-box h2{
-    margin-bottom:15px;
-}
-
-.room-input{
-
-    width:min(300px,90%);
-
-    padding:
-        13px 18px;
-
-    border:none;
-
-    border-radius:25px;
-
-    outline:none;
-
-    text-align:center;
-
-    font-size:17px;
-
-    margin:5px;
-}
-
-.room-button,
-.control{
-
-    border:none;
-
-    padding:
-        13px 22px;
-
-    margin:5px;
-
-    border-radius:25px;
-
-    background:
-        linear-gradient(
-            135deg,
-            #ff1768,
-            #ff5b9a
-        );
-
-    color:#fff;
-
-    font-size:16px;
-
-    font-weight:bold;
-
-    cursor:pointer;
-
-    box-shadow:
-        0 5px 18px
-        rgba(180,0,70,.3);
-
-    transition:.2s;
-}
-
-.room-button:hover,
-.control:hover{
-    transform:translateY(-2px);
-}
-
-.room-button:disabled,
-.control:disabled{
-    opacity:.5;
-    cursor:not-allowed;
-    transform:none;
-}
-
-.room-code{
-
-    display:none;
-
-    margin-top:15px;
-
-    font-size:22px;
-
-    font-weight:bold;
-
-    padding:10px;
-
-    border-radius:20px;
-
-    background:
-        rgba(255,255,255,.15);
-}
-
-.status{
-
-    margin-top:12px;
-
-    font-size:15px;
-
-    line-height:1.9;
-}
-
-
-/* =====================================================
-   GAME
-===================================================== */
-
-.game{
-    padding:20px;
-}
-
-.info{
-
-    display:flex;
-
-    justify-content:center;
-
-    flex-wrap:wrap;
-
-    gap:10px;
-
-    margin-bottom:18px;
-}
-
-.info-box{
-
-    padding:
-        10px 16px;
-
-    border-radius:22px;
-
-    background:
-        rgba(255,255,255,.22);
-
-    border:
-        1px solid
-        rgba(255,255,255,.35);
-}
-
-
-/* =====================================================
-   BOARD
-===================================================== */
-
-.board{
-
-    width:min(650px,94vw);
-
-    aspect-ratio:1 / 1;
-
-    margin:auto;
-
-    display:grid;
-
-    grid-template-columns:
-        repeat(6,1fr);
-
-    grid-template-rows:
-        repeat(6,1fr);
-
-    gap:2px;
-
-    overflow:hidden;
-
-    padding:2px;
-
-    border-radius:16px;
-
-    background:
-        rgba(255,255,255,.22);
-
-    box-shadow:
-        0 0 30px
-        rgba(255,255,255,.4),
-
-        0 15px 45px
-        rgba(100,0,50,.35);
-}
-
-.slot{
-
-    position:relative;
-
-    min-width:0;
-    min-height:0;
-
-    overflow:hidden;
-
-    background:
-        rgba(0,0,0,.12);
-
-    border-radius:2px;
-}
-
-.slot.over{
-
-    outline:
-        3px solid white;
-
-    outline-offset:-3px;
-
-    z-index:20;
-}
-
-
-/*
-   القطعة نفسها تغطي 6 × 6
-   من حجم الـslot
-*/
-
-.piece{
-
-    position:absolute;
-
-    width:600%;
-    height:600%;
-
-    max-width:none;
-    max-height:none;
-
-    background-repeat:no-repeat;
-
-    cursor:pointer;
-
-    user-select:none;
-    -webkit-user-select:none;
-
-    touch-action:manipulation;
-
-    transition:
-        filter .15s ease,
-        opacity .15s ease;
-}
-
-.piece:hover{
-    filter:brightness(1.08);
-}
-
-.piece.selected{
-
-    outline:
-        3px solid #fff;
-
-    outline-offset:-3px;
-
-    filter:brightness(1.2);
-
-    z-index:50;
-}
-
-.piece.dragging{
-    opacity:.45;
-}
-
-.piece.correct{
-
-    box-shadow:
-        inset
-        0 0 0 1px
-        rgba(255,255,255,.35);
-}
-
-.controls{
-    margin-top:20px;
-}
-
-
-/* =====================================================
-   SUCCESS
-===================================================== */
-
-.success{
-
-    display:none;
-
-    position:fixed;
-
-    inset:0;
-
-    z-index:100;
-
-    padding:20px;
-
-    align-items:center;
-    justify-content:center;
-
-    background:
-        radial-gradient(
-            circle,
-            #ffb5d1,
-            #e93278 55%,
-            #92003b
-        );
-}
-
-.success.show{
-    display:flex;
-}
-
-.love-card{
-
-    width:min(760px,100%);
-
-    max-height:92vh;
-
-    overflow-y:auto;
-
-    padding:
-        35px 25px;
-
-    border-radius:32px;
-
-    background:
-        rgba(255,255,255,.2);
-
-    backdrop-filter:
-        blur(18px);
-
-    -webkit-backdrop-filter:
-        blur(18px);
-
-    border:
-        2px solid
-        rgba(255,255,255,.4);
-
-    box-shadow:
-        0 0 60px
-        rgba(255,20,100,.6);
-
-    text-align:center;
-}
-
-.love-card h2{
-
-    font-size:
-        clamp(35px,8vw,70px);
-
-    margin-bottom:10px;
-}
-
-.love-card h3{
-
-    font-size:
-        clamp(25px,5vw,43px);
-
-    margin-bottom:20px;
-
-    color:#ffe0eb;
-}
-
-.message{
-
-    font-size:
-        clamp(17px,3vw,25px);
-
-    line-height:2;
-}
-
-.close-btn{
-
-    margin-top:25px;
-
-    border:none;
-
-    border-radius:25px;
-
-    padding:
-        13px 28px;
-
-    background:#fff;
-
-    color:#b00046;
-
-    font-size:17px;
-
-    font-weight:bold;
-
-    cursor:pointer;
-}
-
-
-/* =====================================================
-   FLOATING HEARTS
-===================================================== */
-
-.heart{
-
-    position:fixed;
-
-    bottom:-60px;
-
-    z-index:200;
-
-    pointer-events:none;
-
-    animation:
-        fly linear forwards;
-}
-
-@keyframes fly{
-
-    from{
-
-        transform:
-            translateY(0)
-            rotate(0)
-            scale(.6);
-
-        opacity:1;
-    }
-
-    to{
-
-        transform:
-            translateY(-115vh)
-            rotate(360deg)
-            scale(1.5);
-
-        opacity:0;
-    }
-}
-
-
-/* =====================================================
-   MOBILE
-===================================================== */
-
-@media(max-width:600px){
-
-    .container{
-        width:98%;
-        padding-top:15px;
-    }
-
-    .game{
-        padding:12px 4px;
-    }
-
-    .room-box{
-        padding:15px 8px;
-    }
-
-    .board{
-        width:min(96vw,430px);
-        border-radius:10px;
-    }
-
-    .info-box{
-        font-size:13px;
-        padding:8px 10px;
-    }
-
-    .room-button,
-    .control{
-        padding:11px 14px;
-        font-size:14px;
-    }
-
-    .subtitle{
-        font-size:15px;
-    }
-
-}
-
-</style>
-</head>
-
-
-<body>
-
-
-<!-- =====================================================
-     BACKGROUND
-===================================================== -->
-
-<div class="romantic-bg">
-
-    <div class="background-love-text">
-
-        I LOVE YOU
-
-        <span>
-            AHMED ❤️ HABIBA
-        </span>
-
-    </div>
-
-    <div class="bg-item heart-1">❤️</div>
-    <div class="bg-item heart-2">💕</div>
-    <div class="bg-item heart-3">💗</div>
-    <div class="bg-item heart-4">💖</div>
-
-    <div class="bg-item flower-1">🌹</div>
-    <div class="bg-item flower-2">🌸</div>
-    <div class="bg-item flower-3">🌹</div>
-    <div class="bg-item flower-4">🌷</div>
-
-</div>
-
-
-<!-- =====================================================
-     MAIN
-===================================================== -->
-
-<div class="container">
-
-    <h1>
-        🧩 لغز حب أحمد وحبيبه ❤️
-    </h1>
-
-    <p class="subtitle">
-
-        يا حبيبه ❤️ تعالي نجمع الصورة سوا 🥹❤️
-
-        <br>
-
-        كل حركة منك أو مني هتظهر عند التاني فورًا ❤️
-
-    </p>
-
-
-    <!-- =================================================
-         IMAGE
-    ================================================= -->
-
-    <div class="image-box">
-
-        <h3>
-            🖼️ صورة البازل
-        </h3>
-
-        <div class="image-help">
-
-            اسم الصورة المطلوب بالضبط:
-
-            <br>
-
-            <span class="image-name">
-                puzzle.jpg.jpeg
-            </span>
-
-            <br>
-
-            لازم تكون الصورة في نفس مكان
-            <strong>index.html</strong>.
-
-            <br>
-
-            <strong>
-                ❤️ الصورة لا تحتاج Firebase Storage
-            </strong>
-
-        </div>
-
-        <div
-            id="imageStatus"
-            class="image-status">
-
-            ⏳ جاري فحص الصورة...
-
-        </div>
-
-    </div>
-
-
-    <!-- =================================================
-         ROOM
-    ================================================= -->
-
-    <div class="room-box">
-
-        <h2>
-            ❤️ غرفة الحب
-        </h2>
-
-        <input
-            id="roomInput"
-            class="room-input"
-            type="text"
-            placeholder="اكتب كود الغرفة"
-            maxlength="6"
-            autocomplete="off"
-        >
-
-        <br>
-
-        <button
-            id="createBtn"
-            class="room-button"
-            disabled>
-
-            ⏳ جاري الاتصال...
-
-        </button>
-
-        <button
-            id="joinBtn"
-            class="room-button"
-            disabled>
-
-            💕 دخول الغرفة
-
-        </button>
-
-        <div
-            id="roomCode"
-            class="room-code">
-        </div>
-
-        <div
-            id="status"
-            class="status">
-
-            ⏳ جاري تجهيز الموقع...
-
-        </div>
-
-    </div>
-
-
-    <!-- =================================================
-         GAME
-    ================================================= -->
-
-    <div class="game">
-
-        <div class="info">
-
-            <div class="info-box">
-
-                القطع الصحيحة:
-
-                <span id="score">
-                    0
-                </span>
-
-                / 36
-
-            </div>
-
-            <div class="info-box">
-
-                📱 اختار قطعة ثم اختار قطعة ثانية للتبديل
-
-            </div>
-
-        </div>
-
-        <div
-            id="board"
-            class="board">
-        </div>
-
-        <div class="controls">
-
-            <button
-                id="resetBtn"
-                class="control"
-                disabled>
-
-                🔀 خلط الصورة من جديد
-
-            </button>
-
-        </div>
-
-    </div>
-
-</div>
-
-
-<!-- =====================================================
-     SUCCESS
-===================================================== -->
-
-<div
-    id="success"
-    class="success">
-
-    <div class="love-card">
-
-        <h2>
-            ❤️ I LOVE YOU ❤️
-        </h2>
-
-        <h3>
-            HABIBA 🥹❤️
-        </h3>
-
-        <div class="message">
-
-            أنا عايز أقولك إني بحبك وبعشقك والله ❤️
-
-            <br><br>
-
-            وإنتي مش بس حبيبتي...
-            إنتي أختي وصحبتي وحياتي كلها
-            ونور عيني وكل حاجة حلوة ليا 🥹❤️
-
-            <br><br>
-
-            إنتي عوض ربنا ليا ❤️
-
-            <br><br>
-
-            وإنتي هدية ونعمة من ربنا 🥹❤️
-
-            <br><br>
-
-            والحاجة اللي بحمد ربنا على وجودها جنبي
-            كل يوم هي إنتي يا حبيبه ❤️
-
-            <br><br>
-
-            <strong>
-
-                بحبك يا أجمل وأحلى حاجة حصلتلي
-                في حياتي ❤️🥹
-
-            </strong>
-
-        </div>
-
-        <button
-            id="closeSuccess"
-            class="close-btn">
-
-            ❤️ بحبك أنا كمان
-
-        </button>
-
-    </div>
-
-</div>
-
-
-<script type="module">
-
-
-/* =====================================================
-   FIREBASE IMPORTS
-===================================================== */
-
-import {
-    initializeApp
-}
-from
-"https://www.gstatic.com/firebasejs/12.1.0/firebase-app.js";
-
-import {
-    getAuth,
-    signInAnonymously
-}
-from
-"https://www.gstatic.com/firebasejs/12.1.0/firebase-auth.js";
-
-import {
-    getFirestore,
-    doc,
-    getDoc,
-    setDoc,
-    onSnapshot,
-    runTransaction
-}
-from
-"https://www.gstatic.com/firebasejs/12.1.0/firebase-firestore.js";
-
-
-/* =====================================================
-   FIREBASE CONFIG
-===================================================== */
-
-const firebaseConfig = {
-
-    apiKey:
-    "AIzaSyCk8uEdbQ-C9CTce_uX8PE5hdzLp38SSbI",
-
-    authDomain:
-    "ahmed-habiba-puzzle.firebaseapp.com",
-
-    projectId:
-    "ahmed-habiba-puzzle",
-
-    storageBucket:
-    "ahmed-habiba-puzzle.firebasestorage.app",
-
-    messagingSenderId:
-    "605865512523",
-
-    appId:
-    "1:605865512523:web:584d4b9d37a50f3fadc7ce",
-
-    measurementId:
-    "G-8X8PDLE8DX"
-};
-
-
-/* =====================================================
-   FIREBASE INIT
-===================================================== */
-
-const app =
-initializeApp(firebaseConfig);
-
-const auth =
-getAuth(app);
-
-const db =
-getFirestore(app);
-
-
-/* =====================================================
-   SETTINGS
-===================================================== */
-
-/*
-   مهم:
-   الصورة لازم تكون بجانب index.html
-*/
-
-const IMAGE_FILE_NAME =
-"puzzle.jpg.jpeg";
-
-const TOTAL_PIECES =
-36;
-
-const GRID_SIZE =
-6;
-
-
-/* =====================================================
-   STATE
-===================================================== */
-
-let firebaseReady =
-false;
-
-let currentRoom =
-null;
-
-let unsubscribeRoom =
-null;
-
-let selectedPosition =
-null;
-
-let draggedPosition =
-null;
-
-let successShown =
-false;
-
-let imageReady =
-false;
-
-let imageURL =
-null;
-
-
-/* =====================================================
-   ELEMENTS
-===================================================== */
-
-const imageStatus =
-document.getElementById(
-    "imageStatus"
-);
-
-const statusElement =
-document.getElementById(
-    "status"
-);
-
-const createButton =
-document.getElementById(
-    "createBtn"
-);
-
-const joinButton =
-document.getElementById(
-    "joinBtn"
-);
-
-const resetButton =
-document.getElementById(
-    "resetBtn"
-);
-
-const roomInput =
-document.getElementById(
-    "roomInput"
-);
-
-const roomCodeElement =
-document.getElementById(
-    "roomCode"
-);
-
-const boardElement =
-document.getElementById(
-    "board"
-);
-
-const scoreElement =
-document.getElementById(
-    "score"
-);
-
-const successElement =
-document.getElementById(
-    "success"
-);
-
-
-/* =====================================================
-   STATUS
-===================================================== */
-
-function setStatus(message){
-
-    statusElement.innerHTML =
-        message;
-
-}
-
-
-/* =====================================================
-   LOAD IMAGE
-===================================================== */
-
-function loadPuzzleImage(){
-
-    return new Promise(
-        (resolve,reject)=>{
-
-            const image =
-                new Image();
-
-            /*
-               إنشاء رابط صحيح للصورة
-               بناءً على مكان index.html
-            */
-
-            imageURL =
-                new URL(
-                    IMAGE_FILE_NAME,
-                    window.location.href
-                ).href;
-
-
-            image.onload =
-            function(){
-
-                imageReady =
-                    true;
-
-
-                /*
-                   نخلي البورد بنفس
-                   نسبة أبعاد الصورة
-                */
-
-                boardElement.style.aspectRatio =
-                    `${image.naturalWidth}/${image.naturalHeight}`;
-
-
-                imageStatus.innerHTML =
-                `
-                    🟢 الصورة اشتغلت بنجاح ❤️
-
-                    <br><br>
-
-                    📄 الملف:
-
-                    <strong>
-                        ${IMAGE_FILE_NAME}
-                    </strong>
-
-                    <br>
-
-                    📐 المقاس:
-
-                    <strong>
-                        ${image.naturalWidth}
-                        ×
-                        ${image.naturalHeight}
-                    </strong>
-                `;
-
-
-                resolve(image);
-
-            };
-
-
-            image.onerror =
-            function(){
-
-                imageReady =
-                    false;
-
-
-                imageStatus.innerHTML =
-                `
-                    ❌ الصورة لم يتم تحميلها.
-
-                    <br><br>
-
-                    الموقع يبحث عن:
-
-                    <br>
-
-                    <strong>
-                        ${IMAGE_FILE_NAME}
-                    </strong>
-
-                    <br><br>
-
-                    📍 الرابط الذي حاول الموقع فتحه:
-
-                    <br>
-
-                    <small
-                        style="
-                            display:block;
-                            margin-top:8px;
-                            word-break:break-all;
-                            opacity:.85;
-                        "
-                    >
-                        ${imageURL}
-                    </small>
-
-                    <br>
-
-                    تأكد أن الصورة موجودة بجانب
-                    <strong>index.html</strong>.
-                `;
-
-
-                reject(
-                    new Error(
-                        "IMAGE_NOT_FOUND: " +
-                        imageURL
-                    )
-                );
-
-            };
-
-
-            /*
-               بدون cache حتى نضمن
-               أن المتصفح يجرب الصورة
-               الجديدة
-            */
-
-            image.src =
-                imageURL +
-                (
-                    imageURL.includes("?")
-                    ? "&"
-                    : "?"
-                ) +
-                "v=" +
-                Date.now();
-
-        }
-    );
-
-}
-
-
-/* =====================================================
-   SHUFFLE
-===================================================== */
-
-function shuffle(array){
-
-    const result =
-        [...array];
-
-
-    for(
-        let i =
-        result.length - 1;
-
-        i > 0;
-
-        i--
-    ){
-
-        const j =
-            Math.floor(
-                Math.random() *
-                (i + 1)
-            );
-
-
-        [
-            result[i],
-            result[j]
-        ] =
-        [
-            result[j],
-            result[i]
-        ];
-
-    }
-
-
-    return result;
-
-}
-
-
-/* =====================================================
-   CREATE SHUFFLED BOARD
-===================================================== */
-
-function createShuffledBoard(){
-
-    let board;
-
-
-    do{
-
-        board =
-            shuffle(
-                Array.from(
-                    {
-                        length:
-                            TOTAL_PIECES
-                    },
-                    (_,index)=>
-                        index
-                )
-            );
-
-    }
-    while(
-        board.every(
-            (piece,index)=>
-                piece === index
-        )
-    );
-
-
-    return board;
-
-}
-
-
-/* =====================================================
-   ROOM CODE
-===================================================== */
-
-function generateRoomCode(){
-
-    const characters =
-        "ABCDEFGHJKLMNPQRSTUVWXYZ23456789";
-
-
-    let code =
-        "";
-
-
-    for(
-        let i = 0;
-
-        i < 6;
-
-        i++
-    ){
-
-        code +=
-            characters[
-                Math.floor(
-                    Math.random() *
-                    characters.length
-                )
-            ];
-
-    }
-
-
-    return code;
-
-}
-
-
-/* =====================================================
-   UPDATE BUTTONS
-===================================================== */
-
-function updateButtons(){
-
-    const canCreate =
-        firebaseReady &&
-        imageReady;
-
-
-    createButton.disabled =
-        !canCreate;
-
-
-    joinButton.disabled =
-        !firebaseReady;
-
-
-    resetButton.disabled =
-        !currentRoom;
-
-
-    if(canCreate){
-
-        createButton.textContent =
-            "❤️ إنشاء غرفة";
-
-    }
-    else{
-
-        createButton.textContent =
-            "⏳ تجهيز...";
-
-    }
-
-}
-
-
-/* =====================================================
-   FIREBASE CONNECTION
-===================================================== */
-
-async function connectFirebase(){
-
-    try{
-
-        setStatus(
-            "⏳ جاري الاتصال بـ Firebase..."
-        );
-
-
-        await signInAnonymously(
-            auth
-        );
-
-
-        firebaseReady =
-            true;
-
-
-        setStatus(
-            `
-            🟢 تم الاتصال بـ Firebase ❤️
-
-            <br>
-
-            جاهز لإنشاء أو دخول غرفة.
-            `
-        );
-
-
-        updateButtons();
-
-    }
-
-    catch(error){
-
-        firebaseReady =
-            false;
-
-
-        console.error(
-            "Firebase connection error:",
-            error
-        );
-
-
-        let message =
-            error.message ||
-            "";
-
-
-        if(
-            message.includes(
-                "auth/operation-not-allowed"
-            )
-        ){
-
-            message =
-            `
-                Anonymous Authentication
-                غير مفعّل.
-
-                <br><br>
-
-                افتح Firebase:
-
-                <br>
-
-                Authentication
-                →
-                Sign-in method
-                →
-                Anonymous
-                →
-                Enable
-            `;
-
-        }
-        else if(
-            message.includes("network") ||
-            message.includes("offline")
-        ){
-
-            message =
-            `
-                الإنترنت أو اتصال Firebase
-                غير متاح.
-
-                <br><br>
-
-                تأكد أنك فاتح الموقع من:
-
-                <br>
-
-                <strong>
-                    https://
-                </strong>
-
-                وليس:
-
-                <br>
-
-                <strong>
-                    file://
-                </strong>
-            `;
-
-        }
-
-
-        setStatus(
-            `
-            ❌ لم يتم الاتصال بـ Firebase
-
-            <br><br>
-
-            ${message}
-            `
-        );
-
-
-        console.error(
-            error
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   CREATE ROOM
-===================================================== */
-
-async function createRoom(){
-
-    if(!firebaseReady){
-
-        alert(
-            "Firebase غير متصل ❤️"
-        );
-
-        return;
-
-    }
-
-
-    if(!imageReady){
-
-        alert(
-            "الصورة puzzle.jpg.jpeg غير موجودة ❤️"
-        );
-
-        return;
-
-    }
-
-
-    createButton.disabled =
-        true;
-
-
-    try{
-
-        setStatus(
-            "⏳ جاري إنشاء غرفة الحب..."
-        );
-
-
-        let code =
-            generateRoomCode();
-
-
-        let roomRef =
-            doc(
-                db,
-                "rooms",
-                code
-            );
-
-
-        let existing =
-            await getDoc(
-                roomRef
-            );
-
-
-        while(
-            existing.exists()
-        ){
-
-            code =
-                generateRoomCode();
-
-
-            roomRef =
-                doc(
-                    db,
-                    "rooms",
-                    code
-                );
-
-
-            existing =
-                await getDoc(
-                    roomRef
-                );
-
-        }
-
-
-        const board =
-            createShuffledBoard();
-
-
-        await setDoc(
-            roomRef,
-            {
-
-                board:
-                    board,
-
-                finished:
-                    false,
-
-                createdAt:
-                    Date.now()
-
-            }
-        );
-
-
-        setStatus(
-            `
-                🟢 تم إنشاء الغرفة ❤️
-
-                <br>
-
-                ابعت الكود لحبيبه:
-
-                <br><br>
-
-                <strong
-                    style="
-                        font-size:28px;
-                        letter-spacing:4px;
-                    "
-                >
-                    ${code}
-                </strong>
-            `
-        );
-
-
-        await openRoom(
-            code
-        );
-
-    }
-
-    catch(error){
-
-        console.error(
-            "Create room error:",
-            error
-        );
-
-
-        alert(
-            "خطأ أثناء إنشاء الغرفة:\n\n" +
-            (error.message || error)
-        );
-
-
-        setStatus(
-            `
-                ❌ لم يتم إنشاء الغرفة
-
-                <br>
-
-                ${error.message || error}
-            `
-        );
-
-    }
-
-    finally{
-
-        updateButtons();
-
-    }
-
-}
-
-
-/* =====================================================
-   JOIN ROOM
-===================================================== */
-
-async function joinRoom(){
-
-    const code =
-        roomInput
-        .value
-        .trim()
-        .toUpperCase();
-
-
-    if(!code){
-
-        alert(
-            "اكتب كود الغرفة ❤️"
-        );
-
-        return;
-
-    }
-
-
-    if(code.length !== 6){
-
-        alert(
-            "كود الغرفة لازم يكون 6 أحرف ❤️"
-        );
-
-        return;
-
-    }
-
-
-    if(!firebaseReady){
-
-        alert(
-            "Firebase غير متصل ❤️"
-        );
-
-        return;
-
-    }
-
-
-    await openRoom(
-        code
-    );
-
-}
-
-
-/* =====================================================
-   OPEN ROOM
-===================================================== */
-
-async function openRoom(code){
-
-    try{
-
-        setStatus(
-            "⏳ جاري فتح الغرفة..."
-        );
-
-
-        const roomRef =
-            doc(
-                db,
-                "rooms",
-                code
-            );
-
-
-        const snapshot =
-            await getDoc(
-                roomRef
-            );
-
-
-        if(!snapshot.exists()){
-
-            alert(
-                "الغرفة غير موجودة ❌"
-            );
-
-
-            setStatus(
-                "❌ الغرفة غير موجودة."
-            );
-
+            piece.classList.add("selected");
 
             return;
 
         }
 
+        if(selectedPosition === position){
 
-        const data =
-            snapshot.data();
-
-
-        if(
-            !Array.isArray(
-                data.board
-            )
-            ||
-            data.board.length !==
-                TOTAL_PIECES
-        ){
-
-            throw new Error(
-                "بيانات البازل داخل الغرفة غير صحيحة."
-            );
-
-        }
-
-
-        currentRoom =
-            code;
-
-
-        roomInput.value =
-            code;
-
-
-        roomCodeElement.style.display =
-            "block";
-
-
-        roomCodeElement.textContent =
-            "❤️ كود الغرفة: " +
-            code;
-
-
-        selectedPosition =
-            null;
-
-
-        renderBoard(
-            data.board
-        );
-
-
-        setStatus(
-            `
-                🟢 متصل بالغرفة ❤️
-
-                <br>
-
-                أي حركة منك أو من حبيبه
-                هتظهر عند الطرف الثاني فورًا.
-            `
-        );
-
-
-        if(unsubscribeRoom){
-
-            unsubscribeRoom();
-
-        }
-
-
-        unsubscribeRoom =
-            onSnapshot(
-
-                roomRef,
-
-                roomSnapshot=>{
-
-                    if(
-                        !roomSnapshot.exists()
-                    ){
-
-                        setStatus(
-                            "❌ الغرفة اتقفلت."
-                        );
-
-                        return;
-
-                    }
-
-
-                    const room =
-                        roomSnapshot.data();
-
-
-                    if(
-                        !Array.isArray(
-                            room.board
-                        )
-                        ||
-                        room.board.length !==
-                            TOTAL_PIECES
-                    ){
-
-                        return;
-
-                    }
-
-
-                    selectedPosition =
-                        null;
-
-
-                    renderBoard(
-                        room.board
-                    );
-
-
-                    if(
-                        room.finished === true
-                    ){
-
-                        showSuccess();
-
-                    }
-                    else{
-
-                        successShown =
-                            false;
-
-
-                        successElement
-                        .classList
-                        .remove(
-                            "show"
-                        );
-
-                    }
-
-                },
-
-                error=>{
-
-                    console.error(
-                        "Realtime error:",
-                        error
-                    );
-
-
-                    setStatus(
-                        `
-                            ❌ انقطع الاتصال بالغرفة.
-
-                            <br>
-
-                            ${error.message}
-                        `
-                    );
-
-                }
-            );
-
-
-        updateButtons();
-
-    }
-
-    catch(error){
-
-        console.error(
-            "Open room error:",
-            error
-        );
-
-
-        alert(
-            "خطأ أثناء دخول الغرفة:\n\n" +
-            (error.message || error)
-        );
-
-
-        setStatus(
-            `
-                ❌ تعذر فتح الغرفة
-
-                <br>
-
-                ${error.message || error}
-            `
-        );
-
-    }
-
-}
-
-
-/* =====================================================
-   RENDER BOARD
-===================================================== */
-
-function renderBoard(board){
-
-    boardElement.innerHTML =
-        "";
-
-
-    for(
-        let position = 0;
-
-        position < TOTAL_PIECES;
-
-        position++
-    ){
-
-        const slot =
-            document.createElement(
-                "div"
-            );
-
-
-        slot.className =
-            "slot";
-
-
-        slot.dataset.position =
-            position;
-
-
-        /*
-           DRAG OVER
-        */
-
-        slot.addEventListener(
-            "dragover",
-            event=>{
-
-                event.preventDefault();
-
-                slot.classList.add(
-                    "over"
-                );
-
-            }
-        );
-
-
-        /*
-           DRAG LEAVE
-        */
-
-        slot.addEventListener(
-            "dragleave",
-            ()=>{
-
-                slot.classList.remove(
-                    "over"
-                );
-
-            }
-        );
-
-
-        /*
-           DROP
-        */
-
-        slot.addEventListener(
-            "drop",
-            async event=>{
-
-                event.preventDefault();
-
-
-                slot.classList.remove(
-                    "over"
-                );
-
-
-                if(
-                    draggedPosition !== null
-                    &&
-                    draggedPosition !== position
-                ){
-
-                    await movePiece(
-                        draggedPosition,
-                        position
-                    );
-
-                }
-
-            }
-        );
-
-
-        const pieceId =
-            board[position];
-
-
-        const piece =
-            createPiece(
-                pieceId,
-                position
-            );
-
-
-        if(
-            pieceId === position
-        ){
-
-            piece.classList.add(
-                "correct"
-            );
-
-        }
-
-
-        slot.appendChild(
-            piece
-        );
-
-
-        boardElement.appendChild(
-            slot
-        );
-
-    }
-
-
-    updateScore(
-        board
-    );
-
-}
-
-
-/* =====================================================
-   CREATE PIECE
-===================================================== */
-
-function createPiece(
-    pieceId,
-    position
-){
-
-    const piece =
-        document.createElement(
-            "div"
-        );
-
-
-    piece.className =
-        "piece";
-
-
-    /*
-       تحديد مكان القطعة
-       داخل الصورة الأصلية
-    */
-
-    const row =
-        Math.floor(
-            pieceId /
-            GRID_SIZE
-        );
-
-
-    const column =
-        pieceId %
-        GRID_SIZE;
-
-
-    piece.style.width =
-        "600%";
-
-
-    piece.style.height =
-        "600%";
-
-
-    piece.style.left =
-        (-column * 100) +
-        "%";
-
-
-    piece.style.top =
-        (-row * 100) +
-        "%";
-
-
-    /*
-       الصورة الحقيقية
-    */
-
-    piece.style.backgroundImage =
-        `url("${imageURL}")`;
-
-
-    piece.style.backgroundSize =
-        "600% 600%";
-
-
-    piece.style.backgroundPosition =
-        `${column * 20}% ${row * 20}%`;
-
-
-    piece.style.backgroundRepeat =
-        "no-repeat";
-
-
-    /*
-       CLICK
-    */
-
-    piece.addEventListener(
-        "click",
-        async()=>{
-
-            if(!currentRoom){
-
-                alert(
-                    "ادخل غرفة الأول ❤️"
-                );
-
-                return;
-
-            }
-
-
-            if(
-                selectedPosition ===
-                null
-            ){
-
-                selectedPosition =
-                    position;
-
-
-                clearSelection();
-
-
-                piece.classList.add(
-                    "selected"
-                );
-
-
-                return;
-
-            }
-
-
-            if(
-                selectedPosition ===
-                position
-            ){
-
-                selectedPosition =
-                    null;
-
-
-                clearSelection();
-
-
-                return;
-
-            }
-
-
-            const from =
-                selectedPosition;
-
-
-            const to =
-                position;
-
-
-            selectedPosition =
-                null;
-
+            selectedPosition = null;
 
             clearSelection();
 
-
-            await movePiece(
-                from,
-                to
-            );
+            return;
 
         }
-    );
+
+        const from = selectedPosition;
+        const to = position;
+
+        selectedPosition = null;
+
+        clearSelection();
+
+        await movePiece(from,to);
+
+    });
 
 
-    /*
-       DRAG
-    */
+    /* للكمبيوتر */
+    piece.draggable = true;
 
-    piece.draggable =
-        true;
+    piece.addEventListener("dragstart",()=>{
 
+        draggedPosition = position;
 
-    piece.addEventListener(
-        "dragstart",
-        ()=>{
-            
-            draggedPosition =
-                position;
+        piece.classList.add("dragging");
 
+    });
 
-            piece.classList.add(
-                "dragging"
-            );
+    piece.addEventListener("dragend",()=>{
 
-        }
-    );
+        draggedPosition = null;
 
+        piece.classList.remove("dragging");
 
-    piece.addEventListener(
-        "dragend",
-        ()=>{
+        document
+            .querySelectorAll(".slot")
+            .forEach(slot=>{
+                slot.classList.remove("over");
+            });
 
-            piece.classList.remove(
-                "dragging"
-            );
-
-
-            draggedPosition =
-                null;
-
-
-            document
-            .querySelectorAll(
-                ".slot"
-            )
-            .forEach(
-                slot=>{
-                    slot.classList.remove(
-                        "over"
-                    );
-                }
-            );
-
-        }
-    );
-
+    });
 
     return piece;
-
 }
 
-
-/* =====================================================
-   CLEAR SELECTION
-===================================================== */
 
 function clearSelection(){
 
     document
-    .querySelectorAll(
-        ".piece"
-    )
-    .forEach(
-        piece=>{
-            piece.classList.remove(
-                "selected"
-            );
-        }
-    );
+        .querySelectorAll(".piece")
+        .forEach(piece=>{
+            piece.classList.remove("selected");
+        });
 
 }
 
 
-/* =====================================================
-   MOVE PIECE
-===================================================== */
+/* تحريك القطعة */
+async function movePiece(from,to){
 
-async function movePiece(
-    from,
-    to
-){
-
-    if(
-        !currentRoom
-        ||
-        from === to
-    ){
-
+    if(!currentRoom || from === to){
         return;
-
     }
 
-
     const roomRef =
-        doc(
-            db,
-            "rooms",
-            currentRoom
-        );
-
+        doc(db,"rooms",currentRoom);
 
     try{
+
+        let won = false;
 
         await runTransaction(
             db,
             async transaction=>{
 
                 const snapshot =
-                    await transaction.get(
-                        roomRef
-                    );
+                    await transaction.get(roomRef);
 
-
-                if(
-                    !snapshot.exists()
-                ){
+                if(!snapshot.exists()){
 
                     throw new Error(
-                        "الغرفة غير موجودة."
+                        "الغرفة غير موجودة"
                     );
 
                 }
-
 
                 const data =
                     snapshot.data();
 
-
                 const board =
-                    Array.isArray(
-                        data.board
-                    )
-                    ?
-                    [...data.board]
-                    :
-                    [];
+                    [...data.board];
 
+                [board[from],board[to]] =
+                    [board[to],board[from]];
 
-                if(
-                    board.length !==
-                    TOTAL_PIECES
-                ){
-
-                    throw new Error(
-                        "بيانات البازل غير صحيحة."
-                    );
-
-                }
-
-
-                /*
-                   تبديل القطعتين
-                */
-
-                [
-                    board[from],
-                    board[to]
-                ] =
-                [
-                    board[to],
-                    board[from]
-                ];
-
-
-                /*
-                   فحص الفوز
-                */
-
-                const finished =
-                    board.every(
-                        (piece,index)=>
-                            piece === index
-                    );
-
-
-                transaction.update(
-                    roomRef,
-                    {
-
-                        board:
-                            board,
-
-                        finished:
-                            finished
-
-                    }
+                won = board.every(
+                    (piece,index)=>piece === index
                 );
+
+                transaction.update(roomRef,{
+                    board:board,
+                    finished:won
+                });
 
             }
         );
 
-    }
+        /* ظهور رسالة الفوز فورًا */
+        if(won){
 
-    catch(error){
+            showSuccess();
 
-        console.error(
-            "Move error:",
-            error
-        );
+        }
 
+    }catch(error){
+
+        console.error(error);
 
         alert(
             "حصل خطأ أثناء تحريك القطعة:\n\n" +
@@ -5552,129 +1249,74 @@ async function movePiece(
         );
 
     }
-
 }
 
 
-/* =====================================================
-   SCORE
-===================================================== */
-
+/* السكور */
 function updateScore(board){
 
-    let score =
-        0;
+    let score = 0;
 
+    board.forEach((piece,index)=>{
 
-    board.forEach(
-        (piece,index)=>{
-
-            if(
-                piece === index
-            ){
-
-                score++;
-
-            }
-
+        if(piece === index){
+            score++;
         }
-    );
 
+    });
 
-    scoreElement.textContent =
-        score;
-
+    scoreElement.textContent = score;
 }
 
 
-/* =====================================================
-   RESET GAME
-===================================================== */
-
+/* إعادة الخلط */
 async function resetRoomGame(){
 
     if(!currentRoom){
 
-        alert(
-            "ادخل غرفة الأول ❤️"
-        );
-
+        alert("ادخل غرفة الأول ❤️");
         return;
 
     }
 
-
     try{
+
+        const roomRef =
+            doc(db,"rooms",currentRoom);
 
         const newBoard =
             createShuffledBoard();
-
-
-        const roomRef =
-            doc(
-                db,
-                "rooms",
-                currentRoom
-            );
-
 
         await runTransaction(
             db,
             async transaction=>{
 
                 const snapshot =
-                    await transaction.get(
-                        roomRef
-                    );
+                    await transaction.get(roomRef);
 
-
-                if(
-                    !snapshot.exists()
-                ){
+                if(!snapshot.exists()){
 
                     throw new Error(
-                        "الغرفة غير موجودة."
+                        "الغرفة غير موجودة"
                     );
 
                 }
 
-
-                transaction.update(
-                    roomRef,
-                    {
-
-                        board:
-                            newBoard,
-
-                        finished:
-                            false
-
-                    }
-                );
+                transaction.update(roomRef,{
+                    board:newBoard,
+                    finished:false
+                });
 
             }
         );
 
+        successShown = false;
 
-        successShown =
-            false;
+        successElement.classList.remove("show");
 
+    }catch(error){
 
-        successElement
-        .classList
-        .remove(
-            "show"
-        );
-
-    }
-
-    catch(error){
-
-        console.error(
-            "Reset error:",
-            error
-        );
-
+        console.error(error);
 
         alert(
             "حصل خطأ أثناء الخلط:\n\n" +
@@ -5682,239 +1324,137 @@ async function resetRoomGame(){
         );
 
     }
-
 }
 
 
-/* =====================================================
-   SUCCESS
-===================================================== */
-
+/* الفوز */
 function showSuccess(){
 
-    if(successShown)
+    if(successShown){
         return;
-
-
-    successShown =
-        true;
-
-
-    successElement
-    .classList
-    .add(
-        "show"
-    );
-
-
-    createHearts();
-
-}
-
-
-/* =====================================================
-   CLOSE SUCCESS
-===================================================== */
-
-function closeSuccess(){
-
-    successElement
-    .classList
-    .remove(
-        "show"
-    );
-
-}
-
-
-/* =====================================================
-   HEARTS
-===================================================== */
-
-function createHearts(){
-
-    const hearts = [
-        "❤️",
-        "💖",
-        "💕",
-        "💗",
-        "💘",
-        "💓"
-    ];
-
-
-    for(
-        let i = 0;
-
-        i < 30;
-
-        i++
-    ){
-
-        setTimeout(
-            ()=>{
-
-                const heart =
-                    document.createElement(
-                        "div"
-                    );
-
-
-                heart.className =
-                    "heart";
-
-
-                heart.textContent =
-                    hearts[
-                        Math.floor(
-                            Math.random() *
-                            hearts.length
-                        )
-                    ];
-
-
-                heart.style.left =
-                    Math.random() *
-                    100 +
-                    "vw";
-
-
-                heart.style.fontSize =
-                    (
-                        20 +
-                        Math.random() *
-                        40
-                    ) +
-                    "px";
-
-
-                heart.style.animationDuration =
-                    (
-                        4 +
-                        Math.random() *
-                        3
-                    ) +
-                    "s";
-
-
-                document.body.appendChild(
-                    heart
-                );
-
-
-                setTimeout(
-                    ()=>{
-                        heart.remove();
-                    },
-                    7500
-                );
-
-            },
-            i * 100
-        );
-
     }
 
+    successShown = true;
+
+    successElement.classList.add("show");
+
+    createHearts();
 }
 
 
-/* =====================================================
-   BUTTON EVENTS
-===================================================== */
+/* إغلاق رسالة الفوز */
+function closeSuccess(){
 
+    successElement.classList.remove("show");
+
+}
+
+
+/* القلوب */
+function createHearts(){
+
+    const hearts =
+        ["❤️","💖","💕","💗","💘","💓"];
+
+    for(let i = 0; i < 30; i++){
+
+        setTimeout(()=>{
+
+            const heart =
+                document.createElement("div");
+
+            heart.className = "heart";
+
+            heart.textContent =
+                hearts[
+                    Math.floor(
+                        Math.random() *
+                        hearts.length
+                    )
+                ];
+
+            heart.style.left =
+                Math.random() * 100 + "vw";
+
+            heart.style.fontSize =
+                (20 + Math.random() * 40) + "px";
+
+            heart.style.animationDuration =
+                (4 + Math.random() * 3) + "s";
+
+            document.body.appendChild(heart);
+
+            setTimeout(()=>{
+
+                heart.remove();
+
+            },7500);
+
+        },i * 100);
+
+    }
+}
+
+
+/* الأزرار */
 createButton.addEventListener(
     "click",
     createRoom
 );
-
 
 joinButton.addEventListener(
     "click",
     joinRoom
 );
 
-
 resetButton.addEventListener(
     "click",
     resetRoomGame
 );
 
-
 document
-.getElementById(
-    "closeSuccess"
-)
-.addEventListener(
-    "click",
-    closeSuccess
-);
+    .getElementById("closeSuccess")
+    .addEventListener(
+        "click",
+        closeSuccess
+    );
 
-
-/* =====================================================
-   ENTER KEY
-===================================================== */
 
 roomInput.addEventListener(
     "keydown",
-    event=>{
+    e=>{
 
-        if(
-            event.key ===
-            "Enter"
-        ){
-
+        if(e.key === "Enter"){
             joinRoom();
-
         }
 
     }
 );
 
 
-/* =====================================================
-   START
-===================================================== */
-
+/* التشغيل */
 async function start(){
-
-    /*
-       تحميل الصورة أولًا
-    */
 
     try{
 
         await loadPuzzleImage();
 
-    }
-
-    catch(error){
+    }catch(error){
 
         console.error(
-            "Image loading error:",
+            "Image error:",
             error
         );
 
     }
-
 
     updateButtons();
-
-
-    /*
-       بعدها Firebase
-    */
 
     await connectFirebase();
 
-
     updateButtons();
-
 }
 
-
-/* =====================================================
-   RUN
-===================================================== */
 
 start();
 
